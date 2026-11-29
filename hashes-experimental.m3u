@@ -1,0 +1,1853 @@
+#EXTM3U
+# ARCHIVO EXPERIMENTAL — agregado de fuentes; no modificar PRO ni BETA
+# Fuentes: hashes.m3u, hashes-beta.m3u, lista-elcano.txt, MyLinkPaste, sport tv (4).m3u
+# Duplicados eliminados por hash exacto. Solo enlaces AceStream con hash de 40 caracteres.
+# No implica que los enlaces estén verificados o funcionen.
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://819b5627494a7830591ed7b995268315edcc7d0a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 720p * · Enlace 2 [PRO hashes.m3u]
+acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 720p ** · Enlace 3 [PRO hashes.m3u]
+acestream://045fd3d76dfd193437543d8104d04d868d29bb41
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 1080p * · Enlace 4 [PRO hashes.m3u]
+acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 1080p ** · Enlace 5 [PRO hashes.m3u]
+acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 1080p ** · Enlace 6 [PRO hashes.m3u]
+acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga · 1080p ** · Enlace 7 [PRO hashes.m3u]
+acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga 2 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://10f8b302cc3b2eb96ee53130286988f07845467a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga 3 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ LaLiga 3 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga 2 · 720p * · Enlace 2 [PRO hashes.m3u]
+acestream://62b8ef3fae89fbd7fe0b83955e491467bbed4066
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga 2 · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://1a3cdaede8067701ef0ced9b09112f72d8e1ba82
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga 2 · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ DAZN LaLiga 2 · 720p · Enlace 1 [PRO hashes.m3u]
+acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://4573b2f3985b08ab29a7a0c4118173abf56b4961
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://17a4e20b6c852bac39bb9d6cbffa9177a54717cf
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://f62faacfd787b5eef5aedcb4964d452c21db0ef9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion · Enlace 5 [PRO hashes.m3u]
+acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion 2 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://08d86e516b881ef67fc8a92cbb8b4d7da37a5651
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion 2 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://829f45b540b58fce31ccfdde1fbfff723b1715ed
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion 2 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://93927c37f60221f66e7421c7ae96aead7b353bab
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ LaLiga TV Hypermotion 3 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://f18ad0066d5b194782d383bdd5abd830b2e7c168
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 1 [PRO hashes.m3u]
+acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 2 [PRO hashes.m3u]
+acestream://bb5a8bf7752e978460ee1710e5e8950a5c9e1f99
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 3 [PRO hashes.m3u]
+acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · 720p ** · Enlace 4 [PRO hashes.m3u]
+acestream://463c956dd6bf90bf91583752e0c633511e45a9e9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · 1080p ** · Enlace 5 [PRO hashes.m3u]
+acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://935afe310d3d04e88eafbb279cc6e2739140107c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://e4dc9305ef1933314ef31c9aa476e7eba38de6e8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://6b4bbb1d4b8b8687330a1954b3692274517748f7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://08c3670fbbee3ee7a06642b72d45e9eb3408da4f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 4 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://c6e038aa3938b4f6a58a212a08b324851a361048
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 5 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://860392c455d7cd2b1664ed6c95a8aa22ee869023
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 6 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://95d4e79a6e558c14cae4c3fe1dd4c3ad8804fd3d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 7 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://93402a76024868654e2c7ba5e7d2b376721767f4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 7 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://d3d4b18229abe086af08097a250615458a04e95e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 8 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 9 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://1f528ed789f615ceccb4f878634ea2b767ec7442
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ RFEF TV · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://2ffc32c0b0d343479df339abca92908bc33c0a09
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ RFEF TV · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://bf95e600e8f546948eb4f170079533b2a38954ac
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ RFEF TV · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://11b5d7c2d559b12d65ee03f543e12aa39c8fc3cb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ RFEF TV · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://36820e768af871a66048cd702f8f3988683f6242
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ Real Madrid TV · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ Real Madrid TV · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 DAZN Baloncesto · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 DAZN Baloncesto · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://e1e543b882178ea985f27285ec87c698d6553027
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 DAZN Baloncesto 2 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 DAZN Baloncesto 3 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://d9e468180fcd3dcd45141dc09f56ea21eb88912e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 2 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://dce8628942410de57606a6849ab6be46de3f9458
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 2 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://d43d6e5e0a6c9ec24f85bbab92d5c8a2771a1572
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 3 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://54e1205da682d519fcc8ddeccff1626b8af86a6a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 3 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://6d493da11517de648f00646c3040d1c8fce91f4a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 4 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://d2b46901e81e835371df1e07c1cc15699b46ed52
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 M+ Baloncesto 4 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://a480728284f91ea3dc2a0b710f40b0e42a44dc43
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 NBA ESPN · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://c50472a723a9c8412dc51fc6ae2761e113014b00
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 NBA League Pass · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://cd7f8f210268b161f399c626cad5b02678f86f7f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 NBA League Pass · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://594d954ecc68f601040630de6671cd648e0964f6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏀 NBA League Pass · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://53c92aafb0dabf38c55b6f3d816f5f10a1977db3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 1 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://626f30abf7243049bbb9035218784265976d3108
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 1 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 2 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 2 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://b649d084ca326e77a26ce78d172a003e320bc4d7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 2 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 3 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://21613b7686a0f8db244638039aa019ccac877005
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 DAZN 4 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://41446170bcb67823481f395a55ac89eab981660a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://3ba3863c20e3b14a379ed7812cbc52c606bfbe9b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://64e015e8aed9abcad5c7dd960b6a1d07e6deb039
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://e1cbf42f80ce35e6ec7c69d8c5307245aebfd1d0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 2 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://f62f06bb905564bf718467658947e24c2b21735f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 2 · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://b9914c456b60655f6997e1e0b85cffb19975d888
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 2 · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://a38ca9c4f4b488112daef66104df45a05a9fb9ad
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 2 · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://6b556144b907286ddc6dc071ecf7362b0fab5f78
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 3 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://6ee61c2b5b3e068b06ced9ce1dde5062af7d4d7e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 3 · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://a754a937e8aefd1babcb2768a4eba769df998a48
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 3 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://84668cf0948056328d6be06ac27c6d4491cbed26
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 4 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://addf06cedd47feeb1833de3593311479ec14a457
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 5 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://34af0440966d3e581718dbe26ff87e868bcacfe6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 5 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://770c89e46a912758cfcc80ecd5a97c4dd0dfe734
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 6 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://9b82a0bff26742b2d207dba0d200be5de5e3b43f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 6 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://f341a18718f395533bff27bf70063c6edfe0f28c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 7 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://cba0a0e912830656b12ca19d5a988d00d05ae493
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 7 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://a9ad43cc44c582584feb87dea04179517a3d8460
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 7 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://718323ef5595bf0e6c4f71f4354fcdcaeb018c82
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Deportes 8 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://31845c2f3fa5b9a5101b2d482b5adafc1b71367b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://27197daae8ce31d03ad69c1ac189333ec608150b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://b20b467fae6af2983ee5163ebcb469eeca9146ee
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://9b7fc5f95b281a9a3370f71a8fe5a375c4655abb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 2 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://75898c06f71b867b147654912bb0db8a19d6086e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 2 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://c04f1daf665ca4b6a8d1f6d552b2bffff1c839d3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 2 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://bec179fcda0f5016821bcc97f34f407d86f128e6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 2 · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://22ed339fb4f878ab562a434d847dd7849736794f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 3 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://042acc23562903fa562caa5c632ca9af9b462862
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 3 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://fe4f07ac796b8c2dfcf462f73ce2c76b011e552a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 3 · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://0e3f0f3e36f1164487381fa64a1cff505dc83a77
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 M+ Vamos 3 · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://e3c1fddec5819fac8a134acba95bd59ac2c1726c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Eurosport 1 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://0c875e3b7827dc275a4fe529b5f339677c857d72
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Eurosport 1 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://38e42762b12e5103896a7bc8d50da6b5fa47184e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Eurosport 1 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://3ff822ee375ac632d7b91fe31b0fe66fed020c2e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Eurosport 2 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://196a1dd0363a0883d9d1b1c0f703f2cfe0df99b7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⛳ M+ Golf · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://d3396a08ea9f2ccc70ecc33e1ee2977b08c7f419
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⛳ M+ Golf · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://dd41423912d132c67cd7281cbf6b45cee13de385
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⛳ M+ Golf · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://710613f440cdf0c4f6521fef7120f06436cc41ea
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⛳ M+ Golf 2 · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://ed56c29a9e2d373d6adb0d71456d8bd72506c143
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⛳ M+ Golf 2 · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://00962019be1f34c24f29c9d1a7ec5c8241d2c4bd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🎾 Sky Sport Tennis · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://c7e20411cecda0cafad50aef6d91822ebc8b9f10
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🎾 Sky Sport Tennis · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://a0adfe52f8a9275067d559debe17523c655975e5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🎾 Tennis Channel · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🎾 Tennis Channel · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://1e6f2808b5604164736b8cf597744e8ddd4c4faf
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://9769aadd250b0701c0bcda94a407f9a2bcc9e207
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://6f02acfff801293b7b64b377533dc8676294c479
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 720p ** · Enlace 3 [PRO hashes.m3u]
+acestream://9dac80fe4cfbc87edd35cab65f91abd9fb971739
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 1080p * · Enlace 4 [PRO hashes.m3u]
+acestream://79587e4c7a6ae12905a6fc8b61147fc59aa38480
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 1080p * · Enlace 5 [PRO hashes.m3u]
+acestream://9944d8bef913ec380e11bec0ea7d565f449604c6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 1080p ** · Enlace 6 [PRO hashes.m3u]
+acestream://70ebe42b14d792f74acf931da7d4eb649bb2df0e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 1080p ** · Enlace 7 [PRO hashes.m3u]
+acestream://8ddb70f5fe3c221d71803481368d4f0a2bbf3667
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN F1 · 1080p ** · Enlace 8 [PRO hashes.m3u]
+acestream://9b1fa0be70ab0bcc78182631d2bff80ade31e940
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN MotoGP · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://962c7fe92b214b0962459bec921a5cdcc28bcfe3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN MotoGP · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://4c5edd25e0b77512172aa1b06c55773ff0d8ceb1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN MotoGP · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://9ad6aa4ed4683e7ea58bf1de241516e1fcd886ef
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN MotoGP · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://36e61c0f5bf9c83ef3bfe9777e3d2f7d9e8e62df
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 DAZN MotoGP · 1080p ** · Enlace 5 [PRO hashes.m3u]
+acestream://3104d58909f284e949844fb6a39e0baf1a6fc3e4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 Sky Sport MotoGP · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://c349a1a8953a4f64c61a6614aec63e11dc7eff96
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 RALLY TV · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://d5d0f01e4b673ea57252c9698c869a96c1b31c25
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏁 RALLY TV · Enlace 2 [PRO hashes.m3u]
+acestream://0438f9fdd9582debfa6cb285b94d93ce694ca1dc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Cuatro · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://53f5cae6541b7c548b7ed408dee2f5a7e0d0b976
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 1 TVE · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://607f7b787f71fcf95a28797f3894c749b34b6446
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 1 TVE · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://63f58d5591124574898aee8c78758195714f6490
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 1 TVE · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://7d48c95f887b612c403b402ee12d271c8e4daf61
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 1 TVE · 4K * · Enlace 4 [PRO hashes.m3u]
+acestream://d12801b4106313b1ca79bd9b4182a12f949fc7b9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 1 TVE · 4K ** · Enlace 5 [PRO hashes.m3u]
+acestream://547b6e97a0886beac574f44c0ddde2fe86a9d447
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 2 TVE · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://d0d58c42b15fbcb1241aa2806531c8a092430cb1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 La 2 TVE · 1080p ** · Enlace 2 [PRO hashes.m3u]
+acestream://36a3ec381718b97e03aeb5512ee51c646ad5f7ce
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Telecinco · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://42d47a6acf224edeef29f89409ecc5e4cc1f52b1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 A Punt · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://5f09f7cae7b7d3fb9b7e492dbab3edfe1e70067c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 A Punt · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://ad7a52a05039e95e73a334e9d4518832ff84f448
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 A Punt · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://fb0f6e32e15857a821240abbed6da0379bed40dc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 A Punt · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://1e0e3067189ce19b341b9e809df2e059a5c6a85e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Esport3 · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://57d0406964dc5e0b69cc457ae5b8957fe69c2a53
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Esport3 · 720p ** · Enlace 2 [PRO hashes.m3u]
+acestream://8392984997d6ce361bca121ca1631cdd04040ae7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Esport3 · 1080p * · Enlace 3 [PRO hashes.m3u]
+acestream://eb0a08dfb47f01b0d8a8f13ab11a1c062d9eebfb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Esport3 · 1080p ** · Enlace 4 [PRO hashes.m3u]
+acestream://20a6f764b55a1cbe34f62d732561b4a09ff50829
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Movistar Plus+ · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://d2b5299ed45cbaf35482bb0869b2c2f75fbed64a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Movistar Plus+ · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 Movistar Plus+ · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",📺 M+ 0 · 1080p ** · Enlace 1 [PRO hashes.m3u]
+acestream://f10b032953cfa1da70dc5d6edf23a83ba5904ba8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Teledeporte · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://d889729516a30bb2ac9e0355a1fbda0d10281e9a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Teledeporte · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://1d9e4ec1c78ae31da88a5f8582eb95d29d329d8d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🐂 Onetoro TV · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://4077be033f5adcd1786ea37aeae7ad77b4697f7f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🥊 Paramount+ UFC · Enlace 1 [PRO hashes.m3u]
+acestream://62a1dc7f52ad0e6fd520be0cc27ede436ecbc41c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🥊 Paramount+ UFC · Enlace 2 [PRO hashes.m3u]
+acestream://5b845a7b10177aaca45f36eac5ef9c46b7b35537
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🥊 Paramount+ UFC · Enlace 3 [PRO hashes.m3u]
+acestream://b2d795e711ec6960bbc3c1f7e82c893db9fee09a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🥊 Paramount+ UFC · Enlace 4 [PRO hashes.m3u]
+acestream://b6b1e18fd680e0525bbbb46a4eeab2da41d7a967
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🥊 Paramount+ UFC · Enlace 5 [PRO hashes.m3u]
+acestream://fd4804b73a229bf8a7ddf045307e9353ddb98dac
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 beIN Sports 3 TR · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 beIN Sports TR · 720p * · Enlace 1 [PRO hashes.m3u]
+acestream://9bf4dabef22c116aa3e23536aabae6ad8f46a16a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 SPORT TV 3 · 720p ** · Enlace 1 [PRO hashes.m3u]
+acestream://3bbfbf4bd176ece16ee8e7e52a7ff52d03ce8478
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 SPORT TV 3 · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://40820f30c5072f7cc9f0e4b42eecc460fbdd8e4b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 SPORT TV 3 · 1080p ** · Enlace 3 [PRO hashes.m3u]
+acestream://b98b2fa1291b9ed9d6eaa36b85699ec9087f6a4a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Sport TV+ · 1080p * · Enlace 1 [PRO hashes.m3u]
+acestream://add32bf660e6ebf7cfda710f20621097800990e7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",🏆 Sport TV+ · 1080p * · Enlace 2 [PRO hashes.m3u]
+acestream://d04d68af86e33ddc4a5d83a6dffd14a473b30a6c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 6 [PRO hashes.m3u]
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 7 [PRO hashes.m3u]
+acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 8 [PRO hashes.m3u]
+acestream://152169ce99e1fd27f2249c18384a121079cdef29
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 9 [PRO hashes.m3u]
+acestream://c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · FHD · Enlace 10 [PRO hashes.m3u]
+acestream://778f08cbae9596ed9e8b2ae0af33ee7a6fe24c6a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones · Enlace 11 [PRO hashes.m3u]
+acestream://3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 4 [PRO hashes.m3u]
+acestream://74ab4e4ec7e2da001f473ca40893b7307b8029c5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 5 [PRO hashes.m3u]
+acestream://6cd53fbbf4e1cbe3e8d794ed3ffd26854af600b2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 6 [PRO hashes.m3u]
+acestream://abdf9058786a48623d0de51a3adb414ae10b6e72
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 7 [PRO hashes.m3u]
+acestream://a6592d8203205ed4156d557cf7e89cd171a0e3cd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 8 [PRO hashes.m3u]
+acestream://4b445a510e487162cb4e8dd76db4f205b61d5584
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 2 · 720p · Enlace 9 [PRO hashes.m3u]
+acestream://38f7b2044e549df2039ff26cefa6f9a60c854d5e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 1080p · Enlace 3 [PRO hashes.m3u]
+acestream://4416843c96b7f7a1bc55c476091a60fff0922bc7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 1080p · Enlace 4 [PRO hashes.m3u]
+acestream://2dc7b50512b2038cdef3198afdad6a825a9b6a32
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 1080p · Enlace 5 [PRO hashes.m3u]
+acestream://d6b1a6748c90eff83989514bf6bf010c3b87d470
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 1080p · Enlace 6 [PRO hashes.m3u]
+acestream://a2737f92238d98040d7c6a1866156bf31c5677dd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 3 · 720p · Enlace 7 [PRO hashes.m3u]
+acestream://cfc371890bfb502737a26de5215e50929c52d0f9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 4 · SD · Enlace 2 [PRO hashes.m3u]
+acestream://65a18a6bd83918a9586b673fec12405aaf4e9f7d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 5 · SD · Enlace 2 [PRO hashes.m3u]
+acestream://67b353ab1c4c2f6396b3ca5c4b45023bd9927561
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 6 · SD · Enlace 2 [PRO hashes.m3u]
+acestream://fdda1f0dd8c33fbdc5a66ab98e291f570cae67cd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 7 · SD · Enlace 3 [PRO hashes.m3u]
+acestream://b7f47db93dced60f54e8f89e2366ed061b534049
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 8 · SD · Enlace 2 [PRO hashes.m3u]
+acestream://fdd9e3660059051660dbd7857443c2b807f258d0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 9 · SD · Enlace 1 [PRO hashes.m3u]
+acestream://69c95dc47b35dde559a6ef025c1b91c89646a17f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 10 · SD · Enlace 1 [PRO hashes.m3u]
+acestream://df67afe5c5f5e82a3ae629d126727b006b65e676
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 11 · SD · Enlace 1 [PRO hashes.m3u]
+acestream://57e284a3c13100baeff7a88dc50949585c9f1277
+
+#EXTINF:-1 group-title="EXPERIMENTAL | PRO hashes.m3u",⚽ M+ Liga de Campeones 12 · SD · Enlace 1 [PRO hashes.m3u]
+acestream://33369549c635dabdb78b95c478c21fcc9e4ee854
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Liga De Campeones HD [BETA hashes-beta.m3u]
+acestream://63e4713e8379f2ebf5e6ed9aa00fbf78ebae7439
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN F1 4K [BETA hashes-beta.m3u]
+acestream://6b94479c24898700089e6b87d28a3ccc72dc4041
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 4K [BETA hashes-beta.m3u]
+acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV FHD [BETA hashes-beta.m3u]
+acestream://0febfb5cac3384f487d55c559bbfc877db2d0357
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV FHD [BETA hashes-beta.m3u]
+acestream://c9321006921967d6258df6945f1d598a5c0cbf1e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV FHD [BETA hashes-beta.m3u]
+acestream://00c9bc9c5d7d87680a5a6bed349edfa775a89947
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV FHD [BETA hashes-beta.m3u]
+acestream://4b528d10eaad747ddf52251206177573ee3e9f74
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV FHD [BETA hashes-beta.m3u]
+acestream://107c3ce5a5d2527c9f06e4eab87477201791f231
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV HD [BETA hashes-beta.m3u]
+acestream://8c30b600cc48899991b452805df48b68d998e61c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV HD [BETA hashes-beta.m3u]
+acestream://f863873de9f7b2996dde19a0657dd89835af3007
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV HD [BETA hashes-beta.m3u]
+acestream://3ace1463a7cad979c3a4002b245487e9982e9f1a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 2 FHD [BETA hashes-beta.m3u]
+acestream://51b363b1c4d42724e05240ad068ad219df8042ec
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 2 HD [BETA hashes-beta.m3u]
+acestream://ad42faa399df66dcd62a1cbc9d1c99ed4512d3b8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 3 FHD [BETA hashes-beta.m3u]
+acestream://7ad14386deef2f45ffe17d30a631dbf79b6a1a87
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 4 FHD [BETA hashes-beta.m3u]
+acestream://eee6144058d6106c243cbde774b05bff4a704a86
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 5 FHD [BETA hashes-beta.m3u]
+acestream://535394f62a810bc5aeb25be75ea5ff7d03e070b2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ LaLigaTV 6 FHD [BETA hashes-beta.m3u]
+acestream://c896d37778f9e43549a788fc22206a655895b51b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga FHD [BETA hashes-beta.m3u]
+acestream://e2b8a4aba2f4ea3dd68992fcdb65c9e62d910b05
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga FHD [BETA hashes-beta.m3u]
+acestream://cc108ae39f92c48f6c946763047bd1c9b7b7d889
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga FHD [BETA hashes-beta.m3u]
+acestream://9c75f1d190c518cfe0f236415b8dccc1f676ef3b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga HD [BETA hashes-beta.m3u]
+acestream://4e6d9cf7d177366045d33cd8311d8b1d7f4bed1f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 2 FHD [BETA hashes-beta.m3u]
+acestream://a231b2fa1f7754433efeb8bb8d69d7b9096dcba8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 2 HD [BETA hashes-beta.m3u]
+acestream://c976c7b37964322752db562b4ad65515509c8d36
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 3 FHD [BETA hashes-beta.m3u]
+acestream://8c71f0e0a5476e10950fc827f9d2a507340aba74
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 4 FHD [BETA hashes-beta.m3u]
+acestream://2792a8a5f4a3f53cd72dec377a2639cd12a6973e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 5 FHD [BETA hashes-beta.m3u]
+acestream://99e544cddbee13798e854c1009ee7d1a93fdedf7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",LaLiga Hypermotion FHD [BETA hashes-beta.m3u]
+acestream://87bb542f974b6b9e89d0f2e20ed6dc93426f4be0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",LaLiga Hypermotion HD [BETA hashes-beta.m3u]
+acestream://a4f072c9b614323ac1258a175f868a909ea3c8cd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",LaLiga Hypermotion M2 FHD [BETA hashes-beta.m3u]
+acestream://709075831bf5c41ed0a20dfbd640aab6c28971f8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",LaLiga Hypermotion 3 [BETA hashes-beta.m3u]
+acestream://778d2f60bb7207addedcca0b9aed98f41529724e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 1 FHD [BETA hashes-beta.m3u]
+acestream://eb6ffec065b26259ad3d1811e0bbb0a5332ed276
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 1 HD [BETA hashes-beta.m3u]
+acestream://7ba1f321f4d0791b7ebd42f41a07c1cd1479e784
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 2 FHD [BETA hashes-beta.m3u]
+acestream://ae68a0835039fab28fd2314108fabd4fab33b8ab
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 2 HD [BETA hashes-beta.m3u]
+acestream://a929eeec1268d69d1556a2e3ace793b2577d8810
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 3 FHD [BETA hashes-beta.m3u]
+acestream://19cd05c7ae26f22737ae5728b571ca36abd8a2e8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN 4 FHD [BETA hashes-beta.m3u]
+acestream://4e83f23945ab3e43982045f88ec31daaa4683102
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN F1 FHD [BETA hashes-beta.m3u]
+acestream://b08e158ea3f5c72084f5ff8e3c30ca2e4d1ff6d1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN F1 FHD [BETA hashes-beta.m3u]
+acestream://bcf9dc38f92e90a71b87bd54b3bac91b76d09a69
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN F1 FHD [BETA hashes-beta.m3u]
+acestream://fd53cfa7055fe458d4f5c0ff59a06cd43723be55
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN F1 HD [BETA hashes-beta.m3u]
+acestream://ed6188dcbb491efeb2092c1a6199226c27f61727
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",GOL PLAY FHD [BETA hashes-beta.m3u]
+acestream://d4627f7b6b237a8556819445b3283d866caceca2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Real Madrid TV [BETA hashes-beta.m3u]
+acestream://d644f9276c8c204882ccc4e80cc26f7986830be8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Barça TV [BETA hashes-beta.m3u]
+acestream://e3362507e7c732b9461bd7bdc74bd054c49b3ba7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Golf FHD [BETA hashes-beta.m3u]
+acestream://4f945b0ba4206fa2676b61e9eaa465ac3dcc8122
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Teledeporte FHD [BETA hashes-beta.m3u]
+acestream://5a272a468eaf25feb032e2c5d377c6276b2299c7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Mega FHD [BETA hashes-beta.m3u]
+acestream://eca5dfd22ce7fc352205749f78ac2c1dff5b5a94
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Toros [BETA hashes-beta.m3u]
+acestream://5e4cd48c79f991fcbee2de8b9d30c4b16de3b952
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 2 FHD [BETA hashes-beta.m3u]
+acestream://c373da9e901d414b7384e671112e64d5a2310c29
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ #Vamos FHD [BETA hashes-beta.m3u]
+acestream://c7c81acdd1a03ecc418c94c2f28e2adb0556c40b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ #Vamos HD [BETA hashes-beta.m3u]
+acestream://0e5d8c9724fa9163f49096b70484e315251eb785
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 FHD [BETA hashes-beta.m3u]
+acestream://8bdd29882fa2c2f9fe49e67b102934c9e293f5a5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 FHD [BETA hashes-beta.m3u]
+acestream://dad5e0e0825cb3e410008f1c4252387b868e740c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 FHD [BETA hashes-beta.m3u]
+acestream://7597d4feb3195079ffa606cf23a183d626ee40ba
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Telecinco HD [BETA hashes-beta.m3u]
+acestream://3d376333ee90d6db3d413fc5764ef635882076f5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes FHD [BETA hashes-beta.m3u]
+acestream://ebca4a63ce3bfda7b272964a1acc5227218184a4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes HD [BETA hashes-beta.m3u]
+acestream://2f3cfd199a49819cbd129689a840dc3d23ab93aa
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 2 FHD [BETA hashes-beta.m3u]
+acestream://f0ee7a2b43c1df5ea9e4fac5bf876d5bef4372b0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 3 FHD [BETA hashes-beta.m3u]
+acestream://799c6b5ee1cf41af077d14e3f9c45a32697eb903
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 4 FHD [BETA hashes-beta.m3u]
+acestream://b40e1de2dcbd7c665f54877b14c830ed67b32a96
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 5 FHD [BETA hashes-beta.m3u]
+acestream://7b361369a40046ad3011086f9d4ae2982fb4d5aa
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 6 FHD [BETA hashes-beta.m3u]
+acestream://8587ed8ac36ac477e1d4176d3159a38bd154d4ce
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Deportes 7 FHD [BETA hashes-beta.m3u]
+acestream://2448f1d084f440eed2fbe847e24f1c02f5659a78
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ #0 [BETA hashes-beta.m3u]
+acestream://864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Cuatro HD [BETA hashes-beta.m3u]
+acestream://8670df538a11c6ec97b3f634981ddc4409ca0333
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 1 [BETA hashes-beta.m3u]
+acestream://c9ee7c95e7a2e9cd0e848b1f70848453652bebc2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 2 [BETA hashes-beta.m3u]
+acestream://d6622ca93e54e493a6910248f8fe1f03aa85bf01
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga FHD [BETA hashes-beta.m3u]
+acestream://fee5612d57824b6e8db780f210ec54093056dc3a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN LaLiga 2 FHD [BETA hashes-beta.m3u]
+acestream://1124d4366348b76a755710c8d0d5728e39d0095c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Supercopa FHD [BETA hashes-beta.m3u]
+acestream://f6beccbc4eea4bc0cda43b3e8ac14790a98b61b4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",M+ Supercopa HD [BETA hashes-beta.m3u]
+acestream://b51f2d9a15b6956a44385b6be531bcabeb099d9d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Movistar + [BETA hashes-beta.m3u]
+acestream://ed74406ccdb3c21941b919db6bffca7f1de015bb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Movistar + [BETA hashes-beta.m3u]
+acestream://1ab443f5b4beb6d586f19e8b25b9f9646cf2ab78
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Movistar + [BETA hashes-beta.m3u]
+acestream://d23497596720b47b096ec0f850d6d26a19d1a336
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Copa FHD [BETA hashes-beta.m3u]
+acestream://20d44589bc1e51ffb60d2cd98fb24019c6736772
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Copa FHD [BETA hashes-beta.m3u]
+acestream://c0d688a5045c5446c35f802a567ac3f0fa72b4b6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Copa FHD [BETA hashes-beta.m3u]
+acestream://2dcc9fa21935872130029206395a12cd10533a75
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Copa FHD [BETA hashes-beta.m3u]
+acestream://335646e7394ea4eda343c95e57852bb70fc4178f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 2 1080 [BETA hashes-beta.m3u]
+acestream://600222a4f98df80a2c0df2d60cb5ff3df9620710
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 2 1080 [BETA hashes-beta.m3u]
+acestream://d6cdd724a97fcf851e7ef641c28d6beb8663496e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 UHD [BETA hashes-beta.m3u]
+acestream://6a54f8fb00406c88f68ac3f3aabc7d084f9573d0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 1 FHD [BETA hashes-beta.m3u]
+acestream://f233f3a8e9ddfae2e43d919789073fc17d9bbd7c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 4K [BETA hashes-beta.m3u]
+acestream://63135c171f056d1d6028f9ffb1637ed704b88a20
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 2 FHD [BETA hashes-beta.m3u]
+acestream://3e0df5e0e93cc867022e320afef0aaecda9509fe
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 3 FHD [BETA hashes-beta.m3u]
+acestream://a62c010c71bfb76b18188f108c3cc4541c34f45e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 4 FHD [BETA hashes-beta.m3u]
+acestream://76a482a4cb53fc28518187c6b814f136b3db3c95
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 5 FHD [BETA hashes-beta.m3u]
+acestream://914ce366baec9b0fb3523dd7ba762a44b597fc40
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 6 FHD [BETA hashes-beta.m3u]
+acestream://1bc614c5aa2a94117c13c7f0be2b8ea31b535f38
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 7 FHD [BETA hashes-beta.m3u]
+acestream://e899a4f1e20f7ce1b39cc529dc237fc29a21855f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 8 FHD [BETA hashes-beta.m3u]
+acestream://721a78f2076faa584c9c09059ffb4e10159f4665
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Eurosport 9 FHD [BETA hashes-beta.m3u]
+acestream://dd9c56ef2f09753c59d9c2e2d2af31aeea6451c0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Telecinco FHD [BETA hashes-beta.m3u]
+acestream://3e73fe77d956b07ff233cdb3b89966fae33391e6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Telecinco FHD [BETA hashes-beta.m3u]
+acestream://6d2af61410d7fb6ed46fc7fe0c199951389bf75b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Telecinco FHD [BETA hashes-beta.m3u]
+acestream://5133d1e8f45095f0b7dabbd78db0ce19a496f7bf
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",Prima Tv [BETA hashes-beta.m3u]
+acestream://f67e3b05a7863b47065b9599a6433f06dac2fcdb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN Mundial 1 [BETA hashes-beta.m3u]
+acestream://414222dc7b69a626f29eb964450dae44b3bc9b36
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN Mundial 2 [BETA hashes-beta.m3u]
+acestream://63b1933154919d116f08e33ffcb31a23f9483989
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN Mundial 3 [BETA hashes-beta.m3u]
+acestream://7cf306fc097deca7005b220b1f6206bd654b5ca5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",DAZN Mundial 4 [BETA hashes-beta.m3u]
+acestream://aab0be9632ef2f53e99f2e596a8e6a30ed34a29c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 FHD [BETA hashes-beta.m3u]
+acestream://9c079e1bbd01814c107e89187b8c24ba0ac306dd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | BETA hashes-beta.m3u",La 1 [BETA hashes-beta.m3u]
+acestream://979d3b873871a5a9a56d3eb481ca77b707e01102
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN Baloncesto 1080p ** [Elcano]
+acestream://c6cc8cba09cf8aa2d5938320a1ebcfd89ac22d47
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN Baloncesto 1080p ** [Elcano]
+acestream://0f8c227759c6b28bc02c9d9166c3f120be79020f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN Baloncesto 2 720p * [Elcano]
+acestream://5ebe8c2bc85fb9c555403031b7af759b05aa4087
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN Baloncesto 3 720p * [Elcano]
+acestream://57bcbd9728b5016e48438630b7e30627a68429bf
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN Baloncesto 3 1080p ** [Elcano]
+acestream://c6a47004a758074d38c28ae23c5b16ab2e516182
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 1080p ** [Elcano]
+acestream://7d69b0c14741cacc0e851604cf34da0ca35b98d2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 2 1080p * [Elcano]
+acestream://3924a58c2fcc1f97c973a3320cc65bf69c5ac30f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 3 1080p ** [Elcano]
+acestream://ae561eef41780388e1a69280027b79a9027eabe5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 4 1080p * [Elcano]
+acestream://067c48855642547ddac789239aec60c5910821c0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 5 1080p * [Elcano]
+acestream://71892f06a6186573476b2fb4ef543b1a44a1c78e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Baloncesto 5 1080p ** [Elcano]
+acestream://a42e875cf6809d8995aeff48f5f10e9ab31b2a9a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 1 720p * [Elcano]
+acestream://e40f24b15b95de1b7a5ed72a0634f921d3940334
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 1 720p ** [Elcano]
+acestream://3d2ede5e3041763b932aa76db82422a875447df8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 1 1080p * [Elcano]
+acestream://39bbebbf9614fcc34b37310f6603ecc987e0158f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 1 1080p ** [Elcano]
+acestream://9da98f665f9c6092e574fa59484ceb664c032e4c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 2 720p ** [Elcano]
+acestream://02832ee6e69d089509c0efa55ab4004e334a8d81
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 2 1080p * [Elcano]
+acestream://7f330c2aca08790036f149083c7d15ae7735c558
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 2 1080p ** [Elcano]
+acestream://1bb42436e8858cb0d086800f98bcd43b741ed332
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 3 1080p * [Elcano]
+acestream://3c09314ba23aa187f441ad6632bfc55371335d5c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 3 1080p ** [Elcano]
+acestream://d1eb63fd5fef2903dd4a5470385108ad5763c043
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN 4 1080p * [Elcano]
+acestream://14a24dd64c492bce48de63d56155e0eb975b4c2c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Eurosport 1 1080p * [Elcano]
+acestream://63fadd3305634481e9cf210663b5730cf5fae478
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Eurosport 1 1080p ** [Elcano]
+acestream://b8a8758706321fe6372c470b2df4815d916829c1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Eurosport 2 720p ** [Elcano]
+acestream://a4cc50f61b8d6e6e23f956c1cf4841cc3e5f167c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Eurosport 2 1080p * [Elcano]
+acestream://132a0f3020633bc08b61286ec8b7b531eb28b955
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 720p ** [Elcano]
+acestream://2b926811c8049c77441c5170e637ddad827bc06c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 720p ** [Elcano]
+acestream://1b98170e93036a03a25938b3b38548af61397701
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 1080p * [Elcano]
+acestream://180abbfa8f499a7cb9175cc42a63c3a78ef2d57c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 1080p * [Elcano]
+acestream://58f918809a92bf94563fb66197207befb181191e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 1080p ** [Elcano]
+acestream://5660a09c63bf3c0370fcebf893a14aa83d4714ca
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 1080p ** [Elcano]
+acestream://d479e645152f198332e70a4c8146d9cd15bcb825
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN F1 1080p ** [Elcano]
+acestream://f8cc362318bc6b667dd6ba90969e3b34675c9a85
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 720p * [Elcano]
+acestream://fcddd76b455039d30ce65c2e1e41e3b2acc369fc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 1080p * [Elcano]
+acestream://6e483159320b03c18be51ebcb724e7e7e3b90e27
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 1080p ** [Elcano]
+acestream://5d86d1a3d761212cbaf45bc92f478058cb50de35
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 2 720p * [Elcano]
+acestream://4930f5fc0f4cc2a5b5320c0d2c0e7be36009f69a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 2 1080p * [Elcano]
+acestream://03270ab6f26ddbb081197bf4f63e96a833145c9f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 2 1080p ** [Elcano]
+acestream://32df9e52b5ca3a1c8be00f1ed3b22169c52ac0ea
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",LaLiga TV Hypermotion 3 1080p ** [Elcano]
+acestream://78f301dbeaaeb51a8650e80ace3eef6dc5d32f25
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 720p * [Elcano]
+acestream://e1660a2cda28e47e48e876f47560a12f41c3beed
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 720p ** [Elcano]
+acestream://edb799b99bc8a970d9347a48e66590059b50a18a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 1080p ** [Elcano]
+acestream://888a259c9806b9130bdaf704f1d3b2d137c0e99b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 1080p ** [Elcano]
+acestream://6b6da9855c5d4c090a5bf5eca3c55f4f3da451f5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 1080p ** [Elcano]
+acestream://8d597ac81ee16689b77addcb1c9d1821303c1cf9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 2 720p ** [Elcano]
+acestream://1ae4fe57c086d985bf2a6f04d5f485b278edee9a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",DAZN LaLiga 3 1080p * [Elcano]
+acestream://a9fa209700bbd1e4572fdf68272480ad101b7a3e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 720p * [Elcano]
+acestream://7edf0f41f687da726d45d5b08f1bf670f18f5063
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 720p * [Elcano]
+acestream://c1445e7e0ca9f1e59e7b57a9ce4b21ee5769cf60
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 720p ** [Elcano]
+acestream://e8f4f54350dcb173f01140295230bc24472718ea
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 1080p * [Elcano]
+acestream://ecafc760a1818e11a39fe4a537d5d19c4feeb843
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 1080p ** [Elcano]
+acestream://cd2a4796a4bf76bb8b61dd4eddc63eb7395e218b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 1080p ** [Elcano]
+acestream://f896237afb70f83ac1f0ca64b538aa1c0c1f9718
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 1080p ** [Elcano]
+acestream://a4fe8090a393f0c441d252bdabbddffeb5d0d326
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 3 720p ** [Elcano]
+acestream://ad80637409ad11653937ba56cd3cc1bccae7a72f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 3 1080p * [Elcano]
+acestream://559f909edcc792178b501fb91fbf28d6394640dd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 3 1080p ** [Elcano]
+acestream://3169bf7fbe9460e8d133447496d37c4c5458c849
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ LaLiga 3 * [Elcano]
+acestream://a06281e4e9d4a5be9f1a0b26b6e30f8eb2cebdda
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 720p * [Elcano]
+acestream://ff0e1806dc0529bc6fdf5246508813fffb3f2fd1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 720p ** [Elcano]
+acestream://210da6e1ee579e8963e62b47e943687e0c86ea03
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 1080p * [Elcano]
+acestream://3a996d7b2b971e9e3ddd42784081de12f8d1c483
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 1080p ** [Elcano]
+acestream://bc98b66ed40392851bcb1c9eca8166a80d880694
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 1080p ** [Elcano]
+acestream://76f0f810b6f72d5e98d188689526a052b0900ac5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 2 720p * [Elcano]
+acestream://8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 2 720p ** [Elcano]
+acestream://9c50223858795ed2360934c389db8ad39b89fbce
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 2 1080p ** [Elcano]
+acestream://ecbca54159ba47f1873b90f0ea2db6f35f15465b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 2 1080p ** [Elcano]
+acestream://97778f11e7264d4fcc3bb4575496828b743a3729
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 3 720p * [Elcano]
+acestream://ba65b116a89c2c2fd50a44e497ec7508e61fba70
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 3 720p ** [Elcano]
+acestream://0f456a24bd967d963f3023dcaf9b85fc18c60b32
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 3 1080p * [Elcano]
+acestream://ad312a4e135c1a2e9f5ca0e65a382dda794eb5f4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 3 1080p ** [Elcano]
+acestream://6791c61745373ccba7bc7d97798a3a1399401067
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 3 1080p ** [Elcano]
+acestream://9ecf7d06c6ed24a6b4a7a76f7ff4951bd89e9f7a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 4 720p ** [Elcano]
+acestream://f864e99d6190874b1dd0a19759ffa6c06c779a7d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 4 1080p * [Elcano]
+acestream://2f258bc82c512417b24a2ab88e36c41358bc4224
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 4 1080p ** [Elcano]
+acestream://bf0fd04f544d9c1f555bc8f4b53ff9c2d292b295
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 4 1080p ** [Elcano]
+acestream://680695cb3706332b7c52fa8daa07a4774391487f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 5 1080p ** [Elcano]
+acestream://99a9841f76ab2db5faa8885e983f36e0a1ce78b8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 6 1080p * [Elcano]
+acestream://1f82efcb3d4fbf728c23dd67ce82ccd9cf964ff8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 6 1080p ** [Elcano]
+acestream://2dac20ec61a17e1bf675ff8cfc7700339e4c28de
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 6 1080p ** [Elcano]
+acestream://9ce149cb61665efd04b3cabfaa7a182f62313e68
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 7 1080p * [Elcano]
+acestream://d53bd1bac92af0000b78c0973268201b1fe877a5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 7 1080p ** [Elcano]
+acestream://e336447c6f28842e6fe60b511d297005b5118bdb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 8 1080p * [Elcano]
+acestream://127550116ee809bdba0b63d94a3af855312eda38
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 8 1080p ** [Elcano]
+acestream://d789ffe5c863251c606997bdcfa32b944f583a5b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Liga de Campeones 9 1080p ** [Elcano]
+acestream://2961690517fee9fefc3ded900cfa1bd914b47892
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",MOVISTAR PLUS 1080p * [Elcano]
+acestream://423d84a999fde31dd1cebad55a55ae7160664b21
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",MOVISTAR PLUS 1080p ** [Elcano]
+acestream://307dc7009b8649338d8325acfe18e4129239404d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 720p * [Elcano]
+acestream://3d225a957a38de94dcc6801538bbe6d1d185d8cc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 720p ** [Elcano]
+acestream://52f573e030a9a55d3e25b0cc972cf6dad3d7ba33
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 1080p * [Elcano]
+acestream://586a6d8ed7296a65289496b967f4080abb15e01a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 1080p ** [Elcano]
+acestream://f31322f8487cffce5b77a00d11f9be76a968f465
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 2 720p ** [Elcano]
+acestream://a1f8f7f65edfd3a7ca91e5f1c9bcbd65b6180ff5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 2 1080p * [Elcano]
+acestream://663a8434b8d1a9f8fe0e6c59f72ad6ede8960ff1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 2 1080p ** [Elcano]
+acestream://d36644d73b5b34a3b4f975f822fe78d82bb9c972
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 3 720p ** [Elcano]
+acestream://3ab12ec9e892ddb4fda0a078615634d77bc1218d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 3 1080p ** [Elcano]
+acestream://a109387d25faa754f6fafc951b1ebc8f8a3ffa26
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 4 720p * [Elcano]
+acestream://db06cf1ca194f7bae0bc8dd56b81db5568017eca
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 5 1080p ** [Elcano]
+acestream://8dadb0f4e9582bad041a0feee7dc25f9928f836c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 6 1080p * [Elcano]
+acestream://dccce18ddbcda2cc399b5a1502f2ddf810a3ce5e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 7 720p * [Elcano]
+acestream://703daa843630cd58999791a84569d814db95bbfc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 7 1080p * [Elcano]
+acestream://b2101db82d40bfb41caf2336a9bf688d2c885778
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 7 1080p ** [Elcano]
+acestream://5b00e1348ae5bfb2fc406e1a2c8dd2996df59d3b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Deportes 8 1080p ** [Elcano]
+acestream://d00ca4f479866cdc31e1150d08d43d6e78c4e84e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Golf 1080p * [Elcano]
+acestream://ae4f7fc836e02b39b1bf19eb91887ea0896493e4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Golf 2 1080p * [Elcano]
+acestream://f51b908c7bc3af0c5641cfd5f24053ec1df7c30a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Golf 2 1080p ** [Elcano]
+acestream://fcaecd4cda836df0a0ceab801057eed2e22b78b9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Vamos 720p * [Elcano]
+acestream://cdc332904a0f9be7db0328b0046c56ac1c0b73c9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ Vamos 720p ** [Elcano]
+acestream://6a820c397bc0c0ed5eacbde84ca2933df3a65c69
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 2 720p * [Elcano]
+acestream://3c4481f7915bb3787cd5f9045cd8d4c85ca90e1d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 2 1080p ** [Elcano]
+acestream://b1da82eaa4617ff024c8df7c6744b82ebc06a236
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 2 1080p ** [Elcano]
+acestream://fdcae9a9f055bce6ba137c0a249bb968fb934852
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 3 720p ** [Elcano]
+acestream://f6d98ae1d78de8536c4d9ce7d7e283e12cb75cb5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 3 1080p * [Elcano]
+acestream://dde9d4a56007994e0a7cc0a5ed5bd68093eeb825
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ VAMOS 3 1080p ** [Elcano]
+acestream://49e604e5fe6d9cde0b669abb806456f1def2933e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",RFEF TV 1080p * [Elcano]
+acestream://60211a036da2a61a1367874d76ad8195749e229a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",RFEF TV 1080p * [Elcano]
+acestream://00e604434e1785d8c630f742bac6717d634ee3d6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",RFEF TV 1080p ** [Elcano]
+acestream://cfbace3e4d2c3d6cae5c333a24fbd764e8869038
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",CUATRO 1080p ** [Elcano]
+acestream://f053eef7ff36bd5111a75b7b04164afc126ea197
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 1 TVE 720p * [Elcano]
+acestream://7153e143b810e31b49f708483fec37add6ef8358
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 1 TVE 1080p ** [Elcano]
+acestream://ca91df96685977ccd96d2813eec3d2624a0d1bf7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 1 TVE 1080p ** [Elcano]
+acestream://37e00ac50993ec2a5c6bc56f4220b6bbfa9b3728
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 1 TVE 4K * [Elcano]
+acestream://af2443ecb57d667056becc5acd0c6c2962756f35
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 1 TVE 4K ** [Elcano]
+acestream://fff8654ad6ef3ddb4ce3998bda9056ab28a66a1a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 2 TVE 1080p * [Elcano]
+acestream://1d7881eac4a9715f7e860a2aa941a2578ada804e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",La 2 TVE 1080p ** [Elcano]
+acestream://8837edc120f90ca57f7950efe0ba742ca1ff350f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",M+ 0 1080p ** [Elcano]
+acestream://cf9186902e798bf1256dab57127a2c6390af1f02
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Telecinco 1080p ** [Elcano]
+acestream://4201cc207063f2ab9708b6a68ec6f820cbdb9782
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",A Punt 1080p * [Elcano]
+acestream://7d7df6d636f90879b3585b0314249896e80d8c6b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",A Punt 1080p * [Elcano]
+acestream://52732c9aa21dcbf8602b354bbc09274ed7b89878
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",A Punt 1080p ** [Elcano]
+acestream://86598061ee84d3eda0026f04f9f7cc55fb4f895a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",A Punt 1080p ** [Elcano]
+acestream://c6c151ad643e1c04287ffb39205bbb40032c196a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Bein Sports 3 TR 720p * [Elcano]
+acestream://426dcabde74d583eb5ea921a4c0669fac2792049
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Bein Sports TR 720p * [Elcano]
+acestream://73cbe0bb404454afae15dbf572b5c5e1d54c35f2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Esport3 720p * [Elcano]
+acestream://af29bd066eab597e8c8e61070c85dc7d35b2678f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Esport3 1080p * [Elcano]
+acestream://cb3554a33b957c111aef5311b6df00e71681cb98
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Esport3 1080p ** [Elcano]
+acestream://72166569359b9e691cb69c368e5fa406f56d05b1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",RALLY TV 1080p * [Elcano]
+acestream://ce3fc726a200327d9a2ced8b79fad47557881cb7
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",RALLY TV ** [Elcano]
+acestream://85fa14c8e1431b78e18cc4b0104b96b21851cff0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Real Madrid TV 1080p * [Elcano]
+acestream://a6dfe5038623b49adab1bb18154d4418329594ff
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Real Madrid TV 1080p ** [Elcano]
+acestream://94d628d301ca9e8fac2f1120e70d2f2c25f8f6cb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",SPORT TV3 720p ** [Elcano]
+acestream://7ced03f98f0412b268bb92a0248c77eebda92392
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",SPORT TV3 1080p * [Elcano]
+acestream://08eaff991858e939510215e859fdd9f55470b132
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",SPORT TV3 1080p ** [Elcano]
+acestream://8ee265eb21d59f835d526d46b0f8c127e2b26800
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Sport TV+ 1080p * [Elcano]
+acestream://69c3e7cb7029e1c6aceb84cbf4001e87294109f0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Sport TV+ 1080p * [Elcano]
+acestream://8ba4bff3d47cb79e9046e9f4bb465992716964cd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Teledeporte 720p ** [Elcano]
+acestream://530c4fe68f46f7eeb168ddb07026f40d96a0b6ce
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Teledeporte 1080p * [Elcano]
+acestream://81aead134bb63a51291d23e793fcddca981ee834
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Teledeporte 1080p ** [Elcano]
+acestream://e2764331e372ba2b3fd65be11eace463405864da
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 720p * [Elcano]
+acestream://b3d78787faa84fdfa4dd2593480e9bb82a4c067e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 720p ** [Elcano]
+acestream://0ede54943cb9471a6a0c66417f2fb54c5c457873
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 1080p * [Elcano]
+acestream://aaf8f939186264a31449c5e31ebf424965b0369f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 1080p * [Elcano]
+acestream://d7952947a5490e9760ffdc08431659071513e3d6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 1080p ** [Elcano]
+acestream://da0e753297be3820bab96bb472bd9d2a148d10c1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Dazn MotoGP 1080p ** [Elcano]
+acestream://e99cb297cf1caf3ab108f4a6ee05d13674a3a880
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",luz * [Elcano]
+acestream://156e0fa05564d0673808644d5aeafe2a8766f975
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",luz ** [Elcano]
+acestream://a06c48306a97a6e16bffa4866a3d0f065e93e670
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Sky Sport MotoGP 1080p ** [Elcano]
+acestream://6edb28f0d30a4114bb204f69bd95203461f2078c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",NBA ESPN 720p * [Elcano]
+acestream://cb5a1f48efe2c30db178955bdc2fddf89d547ab4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",NBA League Pass 1080p * [Elcano]
+acestream://9821bfd262dd41a791b9cb5175314fa227dc139e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",NBA League Pass 1080p * [Elcano]
+acestream://181701bdaa643087bf99bf9916ede42df6eaf543
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",NBA League Pass 1080p ** [Elcano]
+acestream://8a54321894a268fbc5a8622da77f8d2eed7b8c4d
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Sky Sport Tennis 1080p * [Elcano]
+acestream://569690a53345272ddc77b6fbae82ea5f5735e661
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Sky Sport Tennis 1080p ** [Elcano]
+acestream://ca8f9a617846c68363329a272a5dcf9b4275c9e4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Tennis Channel 1080p * [Elcano]
+acestream://a1f28d5eac77119941ae60e7b1f908609bfcb67f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Tennis Channel 1080p ** [Elcano]
+acestream://147223ebf9f6114070afa907d53871717007b0c1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",Onetoro TV 1080p * [Elcano]
+acestream://d515fddc06239e9fe1595990a7668de933a4892f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",UFC * [Elcano]
+acestream://a5a1d20e36cf6bdad0f549606d283690d639a5b9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",UFC * [Elcano]
+acestream://e1a3a1427d7211b5cc8f1110878bfd61388eaa8c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",UFC * [Elcano]
+acestream://b6da3c2260401aebfc57fe1873eb19b82972546f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",UFC * [Elcano]
+acestream://0aa6f665d462d8b6f3f184bfdfe1d0fc0c8b8f31
+
+#EXTINF:-1 group-title="EXPERIMENTAL | Elcano",UFC ** [Elcano]
+acestream://a5135a883f4b579a0509da7e8a40aa854d2ca6ea
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN Baloncesto 720p * [MyLinkPaste]
+acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN Baloncesto 1080p * [MyLinkPaste]
+acestream://1020bfc5ec9a2c1b668cce2c9d04e1bc2ca9b944
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN Baloncesto 1080p ** [MyLinkPaste]
+acestream://9e3073eabea327c06291bf8aac06379c0c93f2ac
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN Baloncesto 2 720p * [MyLinkPaste]
+acestream://2cf76f100aca51839e1d7ca7109678e5b8ce2bb9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN Baloncesto 3 720p * [MyLinkPaste]
+acestream://ed3090e6a99b4a69a49d0deb16f2f181e3317290
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 1080p * [MyLinkPaste]
+acestream://e12c43fb7682a16dcee666b3e7563540ad61dab2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 2 1080p * [MyLinkPaste]
+acestream://cb8e491202df292afc5cd4be387b9bd3ebb590ca
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 2 1080p ** [MyLinkPaste]
+acestream://de8a95f3fe13c8e8350d0cc42356c2e97f2ea373
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 4 1080p * [MyLinkPaste]
+acestream://0316a8ddd74705941dea5b6bf90a2fbfd8bd021e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 5 1080p * [MyLinkPaste]
+acestream://8386be1a2da3e852fe8935381a629e1fa604f6b4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Baloncesto 5 1080p ** [MyLinkPaste]
+acestream://c1a4b01aec9ca89c8c1a59fdb9f60439bded2cb9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 1 720p * [MyLinkPaste]
+acestream://88538ec38157d735fb2f917d2b1015e45c2ada41
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 1 720p ** [MyLinkPaste]
+acestream://a4bacd37e900db881b92f88f193ae4f5d4b71de1
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 1 1080p ** [MyLinkPaste]
+acestream://6e79104b1f7e6445a2ba606bc66bebd1cca0e894
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 2 1080p * [MyLinkPaste]
+acestream://586900f11f8c5a3a655c158ef837e75a879eca2b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 2 1080p ** [MyLinkPaste]
+acestream://25d297f187e991e15d914b55634b391fe30a0586
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN 3 1080p * [MyLinkPaste]
+acestream://ad380a73cab257edea9eb676d24c8be5ff70ca7b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Eurosport 1 1080p * [MyLinkPaste]
+acestream://9e8e05bd143f702daa900c6ab1a2491e7159d43a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Eurosport 1 1080p ** [MyLinkPaste]
+acestream://b0595a031c44f2dfa4f9d34cccc4339f83b9663a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Eurosport 2 720p ** [MyLinkPaste]
+acestream://8913883d8cdf47e596acc6c67bc20ed892855834
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Eurosport 2 1080p * [MyLinkPaste]
+acestream://32e8b6fa0563fa91285393af36eeffcacb970504
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN F1 720p ** [MyLinkPaste]
+acestream://deeb39d6a2c7ef693785fdba4baf6dc7452d2b61
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN F1 1080p * [MyLinkPaste]
+acestream://4236714aa65e854f90bb6b710369bfb6e862cb23
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN F1 1080p ** [MyLinkPaste]
+acestream://5edc7f666fa59e18f3b6c6f2631f353f0e6adf2e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN F1 1080p ** [MyLinkPaste]
+acestream://463e67b7b81a6f38a84dd5df3c522ed73b4f421c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN F1 1080p ** [MyLinkPaste]
+acestream://bbbd1b53d1ab40f0a289ed638784cca08a1439b2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 720p * [MyLinkPaste]
+acestream://1b67f6ee79e186ef13733e9e7a6d30aae1f7ed55
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 1080p * [MyLinkPaste]
+acestream://3edf88aa2b038dca392977cde970660df00a5d36
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 2 720p * [MyLinkPaste]
+acestream://9aeaf9ce7abd8f8d19ed7cd62c5b10589f368c92
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 2 1080p * [MyLinkPaste]
+acestream://e3138f1a8f174892b7b7f3af6daf7ee3a15888c6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 2 1080p ** [MyLinkPaste]
+acestream://6aecc2f70f324f7f92e7e9b60f4f854270f69666
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",LaLiga TV Hypermotion 3 1080p ** [MyLinkPaste]
+acestream://6421ee4421d67ba399d0a3b1e72ff7ead9a29cb4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 720p * [MyLinkPaste]
+acestream://4ee945fabdc6f917d10f487db749c5b29753523e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 1080p ** [MyLinkPaste]
+acestream://21d08c2193cd16b9fe3f1f402e5f3713336dd4b2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 1080p ** [MyLinkPaste]
+acestream://141bb34dcaba129dede41719e4a8dd9e9d039518
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 2 720p * [MyLinkPaste]
+acestream://896ab68ed1ef3c919d68e3768335deabda1adfc2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 2 1080p * [MyLinkPaste]
+acestream://0e8da42adea7a2372ff06648474a2e3b5f858312
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",DAZN LaLiga 2 1080p ** [MyLinkPaste]
+acestream://cb32b5a4025a03c7f65da2218cb622e5518bd959
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 720p * [MyLinkPaste]
+acestream://ad1c7ab18775a1a84e240e18e812051ae37f59d5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 720p * [MyLinkPaste]
+acestream://7f418be09a42f83a17dad2e304ae02f8f11cfdc5
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 720p ** [MyLinkPaste]
+acestream://1bdc6064990aca17ed37775b185fc8696deed244
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 1080p * [MyLinkPaste]
+acestream://64c18dd07556a8e11039be1f448bd73ce9be84ee
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 1080p ** [MyLinkPaste]
+acestream://9236afc7e7ac404577aaa20698731c71ad9b33a3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 1080p ** [MyLinkPaste]
+acestream://ab26ca2517da28f74a3ac55c5eb956d5bf8633b4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 2 1080p ** [MyLinkPaste]
+acestream://7d1db4129f77490b289ad582beb4dae4afacfc50
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 2 * [MyLinkPaste]
+acestream://deb1592763b78e6cf994ce4ffe58837a45013da8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ LaLiga 3 1080p ** [MyLinkPaste]
+acestream://acaa620ed481da2215efddd99d0e92776a0b4510
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 720p * [MyLinkPaste]
+acestream://5d42986f09c7e650aaa5dd8b5a8549ff108ba0ca
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 720p ** [MyLinkPaste]
+acestream://d7f158e66f868346b95e6f9c73cab52a28cf4a15
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 1080p * [MyLinkPaste]
+acestream://40680e435e0d6af0ed1737e7b7ce9a28e9f66e93
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 1080p ** [MyLinkPaste]
+acestream://60d5325768574a0bb1752305d94cf1288e2adcc2
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 1080p ** [MyLinkPaste]
+acestream://7fa602872e62c7836f6107c8a82cf4cc3f29813b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 2 720p ** [MyLinkPaste]
+acestream://8c7902a456328a4d5fd95e73b1123f3fcf118c93
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 2 1080p ** [MyLinkPaste]
+acestream://07f80c236632c9f6c06cd3552a865dca6058b381
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 2 1080p ** [MyLinkPaste]
+acestream://14b2bddbcac8877e462a1d8dc74a80d858a18688
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 3 720p * [MyLinkPaste]
+acestream://6e5bf01c7a86898becea0167e1a5a3ee2333f226
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 3 720p ** [MyLinkPaste]
+acestream://4f7babf35744b274793bb9f16c3163f492198490
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 3 1080p * [MyLinkPaste]
+acestream://bc67da5c1192f574371d6cb8922d9a4b6786395b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 3 1080p ** [MyLinkPaste]
+acestream://9c1815e5622f6c819016a1e234a4d1b853d7f170
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 3 1080p ** [MyLinkPaste]
+acestream://141c3c295b6394502ff2e2c0ad5c2d1b3cbccf8c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 4 720p ** [MyLinkPaste]
+acestream://c4a98d1e73080b06e23ca17e504724c1c973bcf3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 4 1080p ** [MyLinkPaste]
+acestream://b9a1c9715fa2a1688c78385b26189e84e75b1761
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 4 1080p ** [MyLinkPaste]
+acestream://fdc6af3f46eb9ab38b021883215d19bae7bdacbb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 5 1080p * [MyLinkPaste]
+acestream://d6b6b024ab1653c74a5a56196f00d49ac9b864c8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 5 1080p ** [MyLinkPaste]
+acestream://bd6a6655f5f585e97785e14004be5c3e187cce0b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 5 1080p ** [MyLinkPaste]
+acestream://c508517b708c7ea6e7eb1f533b08eda18d41ed22
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 6 720p ** [MyLinkPaste]
+acestream://b65d8bfd3326fbb0a974805598dceafaea862822
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 6 1080p ** [MyLinkPaste]
+acestream://08d75f7722acbe4a024a3bcadcea617504c4778c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 6 1080p ** [MyLinkPaste]
+acestream://304350c5a8aaa063345c6dfb2af39c48add5c9db
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 7 1080p ** [MyLinkPaste]
+acestream://aa3168cd64fa1cea8409dcd1ceb294659de70c00
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 8 1080p * [MyLinkPaste]
+acestream://e349cb9747e15145a208e7b40889cb68cd72bad9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 8 1080p ** [MyLinkPaste]
+acestream://6c72f1e3c1ced6070115a71f892b4dc3db673bee
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Liga de Campeones 9 1080p ** [MyLinkPaste]
+acestream://ef57006d750f8a9df91f338a0e61cfd6116381e9
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",MOVISTAR PLUS 1080p * [MyLinkPaste]
+acestream://d12ec6cf0d831af9f07cd20bc5028daa42570090
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",MOVISTAR PLUS 1080p ** [MyLinkPaste]
+acestream://f989ef8595170b3d2214b0c674b66315b454fd34
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 720p * [MyLinkPaste]
+acestream://a8c60e23b7d217eb899227330d0b153148ecd42c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 720p ** [MyLinkPaste]
+acestream://f304aff2f23f0519ed626cf4ef27bc2201f3565e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 1080p * [MyLinkPaste]
+acestream://60be120bd0cc6782e4f5041dc84413b8b5c98635
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 1080p ** [MyLinkPaste]
+acestream://5f851f8e4907cd8ef8d7f44c0948429ef6e79e00
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 2 720p * [MyLinkPaste]
+acestream://05a43bea1afc0857fa9bd063bcb40af7032c9b19
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 2 720p ** [MyLinkPaste]
+acestream://f6339b8ae05712e26c59a2fe51e1a1af39046330
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 2 1080p * [MyLinkPaste]
+acestream://9f1d8af4de68af6a1a8d80f799e67cb8a12afb45
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 2 1080p ** [MyLinkPaste]
+acestream://77492ec2296eb8bddd4061ed294d803930876dfa
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 3 720p ** [MyLinkPaste]
+acestream://a504fac014c00378bb40f6e9141a0873a57e6163
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 3 1080p * [MyLinkPaste]
+acestream://950941ea26ae1d63d91153f582d2d4dbc45b9e28
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 3 1080p ** [MyLinkPaste]
+acestream://239fc67555e053a344d0259560ae23c37a96e64b
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 4 720p * [MyLinkPaste]
+acestream://aabc797c7fa011ad4ad08b7bdaa9dc61e2cfb5ed
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 5 1080p ** [MyLinkPaste]
+acestream://1ada416757d03ecf95f08c92b25abc151812be64
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 6 1080p * [MyLinkPaste]
+acestream://7dfb2bb9438b960b14ca7d1ef28f8628dfbe7e7e
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 6 1080p ** [MyLinkPaste]
+acestream://1429dcb671e46f17b98e79f1d3c88ec0b02546b6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 7 1080p * [MyLinkPaste]
+acestream://c56462109818f72cf5d6894d062ffe87e15f704f
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Deportes 7 1080p ** [MyLinkPaste]
+acestream://03814dcb774cd631013ad2c2b2bb2ccfdf853205
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ Vamos 720p * [MyLinkPaste]
+acestream://a2ecc7702a6bca1194af7ad0249e1984e763f360
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ VAMOS 2 720p * [MyLinkPaste]
+acestream://215b657e6f466e987f257cf3f52168f7c4b25fd8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ VAMOS 2 1080p * [MyLinkPaste]
+acestream://27fc515bc5009008b409ade6c0c9f12d2d52a784
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ VAMOS 2 1080p ** [MyLinkPaste]
+acestream://eaf8a656967f34def2f28419a64b599e04ba4895
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ VAMOS 3 1080p * [MyLinkPaste]
+acestream://ed226df064d340bb5b617058f523470ae54b406c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ VAMOS 3 1080p * [MyLinkPaste]
+acestream://f8a0b51b46940e8964542ebc5d53d6b8e2d752a0
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",RFEF TV 1080p * [MyLinkPaste]
+acestream://a7b5c04af991db5dfd102070a7aee75778240977
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",RFEF TV 1080p * [MyLinkPaste]
+acestream://208790a77fe517fa2e1a482c6cccc2dc1cdbe14c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",RFEF TV 1080p ** [MyLinkPaste]
+acestream://18d1af15ff52b564c1bf89869d0a2a19188ccd11
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",CUATRO 1080p ** [MyLinkPaste]
+acestream://cebd40d3df6d45314ea155cd4edcf908bb81ae03
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 1 TVE 4K * [MyLinkPaste]
+acestream://8c7fdcd54f801832ae42bccad65d6398570bda17
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 1 TVE 4K ** [MyLinkPaste]
+acestream://d3e644857024a10aa8f21d34857ea4bb20394a41
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 1 TVE 720p * [MyLinkPaste]
+acestream://34f0ca1417b930c31ede5e8eb81c1a9b417f2106
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 1 TVE 1080p ** [MyLinkPaste]
+acestream://8b60fdbfb6ff83b8b1a22864c3007acea4ff2db6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 1 TVE 1080p ** [MyLinkPaste]
+acestream://4ce1d784cf9b1fda3f73a5a1eedcd342b952bc29
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 2 TVE 1080p * [MyLinkPaste]
+acestream://44a0ce503eac925ba2a3edc64a65afa03b3cc654
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",La 2 TVE 1080p ** [MyLinkPaste]
+acestream://5b7cdad234fe3a5ff928397fc9461f7240b67553
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",M+ 0 1080p ** [MyLinkPaste]
+acestream://3a88d7f05db09801e240144ab576b84c39ebed6c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Telecinco 1080p ** [MyLinkPaste]
+acestream://89d11458b0c935e8d017a2bef7d08db1c24b26ec
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",A Punt 1080p * [MyLinkPaste]
+acestream://6a8d983e427264f95610ba86af0fe1175c1d956a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",A Punt 1080p * [MyLinkPaste]
+acestream://11cb71c0b92cf97d44c96bd533abdd1c8bcfdcf4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",A Punt 1080p ** [MyLinkPaste]
+acestream://b546c9a5998de1628afcbf73653a893294ae39c3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",A Punt 1080p ** [MyLinkPaste]
+acestream://8b019f0c136da2d05cd695c612ae8ea67846fcb4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Bein Sports 2 TR 1080p * [MyLinkPaste]
+acestream://a7184e0b4ce5484ede13841e119aedebcfd106c8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Bein Sports 3 TR 720p * [MyLinkPaste]
+acestream://83cf8863e352cb2b98d556ca655ad1ec34296e94
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Bein Sports TR 1080p * [MyLinkPaste]
+acestream://abdb52252549d89cd0d0390417bd3c98c9bddb63
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Esport3 720p * [MyLinkPaste]
+acestream://c755ce5dc95aea9aad950b51b2e5329c8c93297a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Esport3 1080p * [MyLinkPaste]
+acestream://c61abcd996ba2749c4efc383a1252b74288cbe82
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Esport3 1080p ** [MyLinkPaste]
+acestream://6a540b5777fe88e8dfad78be46544e87e766d67a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",RALLY TV 1080p * [MyLinkPaste]
+acestream://a0a82b719e5695ed7e4485be25ed9ec1bc974432
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",RALLY TV ** [MyLinkPaste]
+acestream://f345a41d3f80cf8aa8928a4341ca3a42eba52f08
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Real Madrid TV 1080p * [MyLinkPaste]
+acestream://b1a862efaf38730ffdb5a016a5d1d06dbca0ef6a
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Real Madrid TV 1080p ** [MyLinkPaste]
+acestream://47eeadc409dba6df15f760f6b9c4e65f73f2efdb
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Sport TV+ 1080p * [MyLinkPaste]
+acestream://0fbb967d953fe1568c8d05b8e2501df3e457ef55
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Sport TV+ 1080p * [MyLinkPaste]
+acestream://30f30833d16e3ea39ddf0514c880be3758a56dd6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",SPORT TV3 720p ** [MyLinkPaste]
+acestream://3470aae3463880299717ac8cc8a4832299daacf8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",SPORT TV3 1080p * [MyLinkPaste]
+acestream://75d8fd31f7904e36bd5f937f6c1c16fa135b5fea
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",SPORT TV3 1080p ** [MyLinkPaste]
+acestream://b64d4a3760d971a43271343da18fabe22315a9d8
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Teledeporte 720p ** [MyLinkPaste]
+acestream://5dfb3ff59c2e74af038cf0bc6737f642085a8a08
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Teledeporte 1080p * [MyLinkPaste]
+acestream://dedcc558023307a8ac04ab79d051b057c0d04366
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Teledeporte 1080p ** [MyLinkPaste]
+acestream://cf04e7ca42c9c890623155101b892faaf15536fc
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Dazn MotoGP 720p * [MyLinkPaste]
+acestream://218137b5dc6bb17ec3df65019225ceb7ddeb37e6
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Dazn MotoGP 1080p * [MyLinkPaste]
+acestream://67432c0f35d043614507ffedf8200380ee428ffd
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Dazn MotoGP 1080p ** [MyLinkPaste]
+acestream://7ad59ae667501a487ac7cc9f694d0f7446b30e55
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Dazn MotoGP 1080p ** [MyLinkPaste]
+acestream://cf3b2fd13ef43c7e6c7effaf9065586dc46ad693
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",luz * [MyLinkPaste]
+acestream://8da82cf7ff83f4571c7c98303b46065c9a812a58
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",luz ** [MyLinkPaste]
+acestream://71c7f9e50cbba53a21dd4b05113c62eb892efca3
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Sky Sport MotoGP 1080p ** [MyLinkPaste]
+acestream://d933ebd0e8b3ad1b2f99dee14e2fb94d70b4d5ba
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",NBA ESPN 720p * [MyLinkPaste]
+acestream://522cf3de45d2aa4fe2182e6493bb27557218926c
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",NBA League Pass 1080p * [MyLinkPaste]
+acestream://4ac0d23de10fcce906eb152927e124526ba07b87
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",NBA League Pass 1080p * [MyLinkPaste]
+acestream://41c881384a2c74f375dd763c0e2634349dff89c4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",NBA League Pass 1080p * [MyLinkPaste]
+acestream://1214764fa46739d66d7f2abdc9ffc33fee691401
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Sky Sport Tennis 1080p ** [MyLinkPaste]
+acestream://12cea50e2a6b37e82705387bc845067565f60e85
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Tennis Channel 1080p * [MyLinkPaste]
+acestream://70519255b522ad2a48887fcf50f6c4e843910426
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",Onetoro TV 1080p * [MyLinkPaste]
+acestream://5402737cd38020bcccc21520494f7774de67e332
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",UFC * [MyLinkPaste]
+acestream://93b234910a10db4404a0649f0d50065afcfe5135
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",UFC * [MyLinkPaste]
+acestream://dd75e480b208503352b9b53e24becc4557a54fc4
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",UFC * [MyLinkPaste]
+acestream://4fbe958630154da2c5533dfeef29b0c50379ba09
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",UFC * [MyLinkPaste]
+acestream://c30a60aee5d8b3391accd2ccbea3618214b71c06
+
+#EXTINF:-1 group-title="EXPERIMENTAL | MyLinkPaste",UFC ** [MyLinkPaste]
+acestream://94924ac6dab26f7210fe2781625d2cf5d0b846a7
