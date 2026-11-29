@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "catalogs": [
+    {
+      "id": "mega-test",
+      "file": "hashes-experimental.m3u",
+      "label": "MEGA M3U — prueba de carga"
+    }
+  ]
+}
