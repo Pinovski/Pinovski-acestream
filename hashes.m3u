@@ -3,7 +3,7 @@
 
 # ACTUALIZADO: PREVISUALIZACIÓN 20/11/2026
 # TOTAL CANALES: 69
-# TOTAL ENLACES: 161
+# TOTAL ENLACES: 164
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
 
 #EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 720p ** · Enlace 1
@@ -47,6 +47,15 @@ acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9
 
 #EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 720p · Enlace 1
 acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2
+
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 720p * · Enlace 2
+acestream://62b8ef3fae89fbd7fe0b83955e491467bbed4066
+
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 1080p * · Enlace 3
+acestream://1a3cdaede8067701ef0ced9b09112f72d8e1ba82
+
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 1080p ** · Enlace 4
+acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8
 
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 1
 acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
