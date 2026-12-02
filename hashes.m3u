@@ -93,8 +93,6 @@ acestream://bef4ed0208f8b6da99ca37ed30285a5dfda459c8
 acestream://4855b5c3263f207260e1c6cbd8c234df799cf7f2
 
 
-
-
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 1
 acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
 
@@ -259,6 +257,54 @@ acestream://21613b7686a0f8db244638039aa019ccac877005
 
 #EXTINF:-1 tvg-id="DAZN 4" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 4 · 1080p * · Enlace 1
 acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
+#EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="DEPORTES | INTERNACIONAL",🏆 beIN Sports 3 TR · 720p * · Enlace 1
+acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
+
+#EXTINF:-1 tvg-id="beIN Sports TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="DEPORTES | INTERNACIONAL",🏆 beIN Sports TR · 720p * · Enlace 1
+acestream://9bf4dabef22c116aa3e23536aabae6ad8f46a16a
+
+#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 720p ** · Enlace 1
+acestream://3bbfbf4bd176ece16ee8e7e52a7ff52d03ce8478
+
+#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 1080p * · Enlace 2
+acestream://40820f30c5072f7cc9f0e4b42eecc460fbdd8e4b
+
+#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 1080p ** · Enlace 3
+acestream://b98b2fa1291b9ed9d6eaa36b85699ec9087f6a4a
+
+#EXTINF:-1 tvg-id="Sport TV+" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 Sport TV+ · 1080p * · Enlace 1
+acestream://add32bf660e6ebf7cfda710f20621097800990e7
+
+#EXTINF:-1 tvg-id="Sport TV+" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 Sport TV+ · 1080p * · Enlace 2
+acestream://d04d68af86e33ddc4a5d83a6dffd14a473b30a6c
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",TNT Sport 2 UK
+acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",Ziggo Sport NL
+acestream://fcd7621df513f600652b4813d5d8fd1daed60058
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",Polsat Sport Premium 2 PL
+acestream://3147c586346aee00c005d1caa55204d38678c95f
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! Football 2 (HD)
+acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! Football 2
+acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
+
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! HD
+acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+
+#EXTINF:-1 tvg-id="DAZN 1 POR" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | INTERNACIONAL",🏆 DAZN 1 POR
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+
+#EXTINF:-1 tvg-id="Premier Sports 2 UK" group-title="DEPORTES | INTERNACIONAL",🏆 Premier Sports 2 UK
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
+
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="DEPORTES | INTERNACIONAL",🏆 Sky Sports LaLiga · 1080p
+acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
+
 
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR",🏆 M+ Deportes · 720p * · Enlace 1
 acestream://41446170bcb67823481f395a55ac89eab981660a
@@ -527,26 +573,6 @@ acestream://b6b1e18fd680e0525bbbb46a4eeab2da41d7a967
 #EXTINF:-1 tvg-id="Paramount+ UFC" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | UFC",🥊 Paramount+ UFC · Enlace 5
 acestream://fd4804b73a229bf8a7ddf045307e9353ddb98dac
 
-#EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="DEPORTES | INTERNACIONAL",🏆 beIN Sports 3 TR · 720p * · Enlace 1
-acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
-
-#EXTINF:-1 tvg-id="beIN Sports TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="DEPORTES | INTERNACIONAL",🏆 beIN Sports TR · 720p * · Enlace 1
-acestream://9bf4dabef22c116aa3e23536aabae6ad8f46a16a
-
-#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 720p ** · Enlace 1
-acestream://3bbfbf4bd176ece16ee8e7e52a7ff52d03ce8478
-
-#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 1080p * · Enlace 2
-acestream://40820f30c5072f7cc9f0e4b42eecc460fbdd8e4b
-
-#EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 1080p ** · Enlace 3
-acestream://b98b2fa1291b9ed9d6eaa36b85699ec9087f6a4a
-
-#EXTINF:-1 tvg-id="Sport TV+" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 Sport TV+ · 1080p * · Enlace 1
-acestream://add32bf660e6ebf7cfda710f20621097800990e7
-
-#EXTINF:-1 tvg-id="Sport TV+" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 Sport TV+ · 1080p * · Enlace 2
-acestream://d04d68af86e33ddc4a5d83a6dffd14a473b30a6c
 
 # PRUEBAS TEMPORALES: enlaces adicionales M+ Liga de Campeones (25/11/2026)
 
@@ -692,32 +718,9 @@ acestream://a07a333a7cd28c9771b0c7c97f1f491c1bb7fa55
 acestream://b2574f1ce717712d46fb573bc4ab898dfaa3ea74
 #EXTINF:-1 group-title="MOTOR | MOTOGP",DAZN MotoGP · 1080p **
 acestream://1fb9b05f30cfa674264a3426167b0b65810571ae
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",TNT Sport 2 UK
-acestream://d63d8a57cf471394bfa9f619bbd68b01ae27a801
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",Ziggo Sport NL
-acestream://fcd7621df513f600652b4813d5d8fd1daed60058
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",Polsat Sport Premium 2 PL
-acestream://3147c586346aee00c005d1caa55204d38678c95f
 
 # NUEVOS ENLACES ACESTREAM: actualización 01/12/2026
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! Football 2 (HD)
-acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! Football 2
-acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
-
-
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",MATCH! HD
-acestream://a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-
-#EXTINF:-1 tvg-id="DAZN 1 POR" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | INTERNACIONAL",🏆 DAZN 1 POR
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-
-#EXTINF:-1 tvg-id="Premier Sports 2 UK" group-title="DEPORTES | INTERNACIONAL",🏆 Premier Sports 2 UK
-acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
-
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="DEPORTES | INTERNACIONAL",🏆 Sky Sports LaLiga · 1080p
-acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
 
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga 4 · 1080p · Enlace 2
 acestream://284158b884b91cc476a34cd49568adbd37741eb8
