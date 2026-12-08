@@ -306,6 +306,12 @@ acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
 acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
 
 
+#EXTINF:-1 tvg-id="Okko" group-title="DEPORTES | INTERNACIONAL",🏆 Okko · Bayern de Múnich - Paderborn
+acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c
+
+#EXTINF:-1 tvg-id="Okko" group-title="DEPORTES | INTERNACIONAL",🏆 Okko · Toulouse - PSG
+acestream://aca05dc506242324c1727525d0535ceda24f8dea
+
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR",🏆 M+ Deportes · 720p * · Enlace 1
 acestream://41446170bcb67823481f395a55ac89eab981660a
 
