@@ -2,7 +2,7 @@
 #EXTVLCOPT:network-caching=1000
 
 # ACTUALIZADO: 08/12/2026
-# CATEGORÍAS: 25
+# CATEGORÍAS: 26
 # TOTAL ENTRADAS: 319 (306 Acestream + 13 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
 # ORGANIZACIÓN: bloques contiguos por categoría temática
@@ -431,8 +431,6 @@ acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
 acestream://42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 Setanta Live 2 [RU] · Enlace adicional
 acestream://f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 Sky Sports Cricket [UK] · Enlace adicional
-acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 VIASAT SPORT HD [RU] · Enlace adicional
 acestream://dec96c86080c26ddf667ea90adfb513a40007a0b
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 Ziggo Sport 2 · Enlace adicional
@@ -695,3 +693,7 @@ acestream://99f0646986e9266836dd79047dedecb04e243857
 # ===== DEPORTES | HÍPICA =====
 #EXTINF:-1 group-title="DEPORTES | HÍPICA",🏇 Конный мир HD [RU] · Enlace adicional
 acestream://96951e5de62a3e7095a1ed8a191817c8935e7017
+
+# ===== DEPORTES | CRICKET =====
+#EXTINF:-1 group-title="DEPORTES | CRICKET",🏏 Sky Sports Cricket [UK] · Enlace adicional
+acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd
