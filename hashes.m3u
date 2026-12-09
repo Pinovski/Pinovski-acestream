@@ -103,11 +103,13 @@ acestream://f18ad0066d5b194782d383bdd5abd830b2e7c168
 # ===== FÚTBOL | LIGA DE CAMPEONES =====
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 1
 acestream://91b2a1fe85f5bb4a6cf9ef6d01cc65883d986920
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 2
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · 1080p · Enlace 2
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 3
 acestream://97df5b7824948972d041d8ca2a4d29c90b641bc9
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · 720p ** · Enlace 3
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · 720p ** · Enlace 4
 acestream://463c956dd6bf90bf91583752e0c633511e45a9e9
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · 1080p ** · Enlace 4
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · 1080p ** · Enlace 5
 acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones 2 · 1080p * · Enlace 1
 acestream://935afe310d3d04e88eafbb279cc6e2739140107c
@@ -149,21 +151,21 @@ acestream://d3d4b18229abe086af08097a250615458a04e95e
 acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_9_1080p_" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones 9 · 1080p ** · Enlace 1
 acestream://1f528ed789f615ceccb4f878634ea2b767ec7442
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 5
-acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 6
-acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
+acestream://e572a5178ff72eed7d1d751a18b4b3419699f370
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 7
-acestream://152169ce99e1fd27f2249c18384a121079cdef29
+acestream://91af434b0bb521189286f8cbbab1aed39d7536fe
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 8
+acestream://152169ce99e1fd27f2249c18384a121079cdef29
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 9
 acestream://c16b4fab1f724c94cad92081cbb7fc7c6fe8a2cc
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · FHD · Enlace 9
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · FHD · Enlace 10
 acestream://778f08cbae9596ed9e8b2ae0af33ee7a6fe24c6a
-#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 10
-acestream://3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 11
-http://99ab99.com:80/Veranew2701/TUzhu79ux9/40631
+acestream://3a3858cae88f14bbe00f54ba6c9ebf7b1de1e9b6
 #EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 12
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40631
+#EXTINF:-1 tvg-id="M+ Liga de Campeones" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones · Enlace 13
 http://dalmanve.bio:2082/rocky21/UJPrMzh6kSGw/151714
 #EXTINF:-1 tvg-id="M+ Liga de Campeones 2" tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc2.png" group-title="FÚTBOL | LIGA DE CAMPEONES",⚽ M+ Liga de Campeones 2 · 1080p · Enlace 5
 acestream://74ab4e4ec7e2da001f473ca40893b7307b8029c5
