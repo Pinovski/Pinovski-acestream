@@ -27,6 +27,8 @@ acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f
 acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p * · Enlace 1
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p * · Enlace 2
+acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 720p * · Enlace 3
 acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 720p * · Enlace 4
@@ -41,8 +43,6 @@ acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c
 acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 9
 acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p * · Enlace 2
-acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 10
 acestream://ed7e13883118caa91c23dd8778f0afe826e9de3e
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p · Enlace 11
