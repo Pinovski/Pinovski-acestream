@@ -9,14 +9,14 @@
 # IMPORTACIÓN: Sport TV by TokyoGhoull; hashes nuevos añadidos y duplicados exactos omitidos
 
 # ===== FÚTBOL | LALIGA =====
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 720p ** · Enlace 1
-acestream://819b5627494a7830591ed7b995268315edcc7d0a
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 720p ** · Enlace 2
-acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p * · Enlace 3
-acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p · Enlace 4
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p · Enlace 1
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 720p ** · Enlace 2
+acestream://819b5627494a7830591ed7b995268315edcc7d0a
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 720p ** · Enlace 3
+acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5
+#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p * · Enlace 4
+acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
 #EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p · Enlace 5
 acestream://ff0999e4e6bfed81fc236b2a8283be63a0ba03f6
 #EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga · 1080p · Enlace 6
