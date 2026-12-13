@@ -253,6 +253,12 @@ acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
 acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
 
 # ===== FÚTBOL | INTERNACIONAL =====
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports LaLiga · 1080p
+acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
+#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Football [UK] · Enlace adicional
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ SkySP PL [UK] · Enlace adicional
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN Sports 3 TR · 720p * · Enlace 1
 acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ Polsat Sport Premium 2 PL
@@ -261,16 +267,10 @@ acestream://3147c586346aee00c005d1caa55204d38678c95f
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ MATCH! Football 2
 acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports LaLiga · 1080p
-acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
 #EXTINF:-1 tvg-id="Okko" group-title="FÚTBOL | INTERNACIONAL",⚽ Okko · Bayern de Múnich - Paderborn
 acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c
 #EXTINF:-1 tvg-id="Okko" group-title="FÚTBOL | INTERNACIONAL",⚽ Okko · Toulouse - PSG
 acestream://aca05dc506242324c1727525d0535ceda24f8dea
-#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Football [UK] · Enlace adicional
-acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ SkySP PL [UK] · Enlace adicional
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ Матч! Футбол 1 ( original ) [RU] · Enlace adicional
 acestream://b28db77c5084da7993395d77df96c30bb134f0a9
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ Матч! Футбол 3 ( original ) [RU] · Enlace adicional
