@@ -157,33 +157,24 @@ acestream://bcb1fd32937fd165753d203c01c36b53915f0a42
 acestream://f5b418381a11f4d960430d7527a43de02cf8db
 
 # ===== FÚTBOL | HYPERMOTION =====
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 1
-acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 2
-acestream://4573b2f3985b08ab29a7a0c4118173abf56b4961
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p * · Enlace 3
-acestream://17a4e20b6c852bac39bb9d6cbffa9177a54717cf
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 4
-acestream://f62faacfd787b5eef5aedcb4964d452c21db0ef9
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · Enlace 5
-acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 2 · 720p * · Enlace 1
-acestream://08d86e516b881ef67fc8a92cbb8b4d7da37a5651
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 2 · 1080p * · Enlace 2
-acestream://829f45b540b58fce31ccfdde1fbfff723b1715ed
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 2 · 1080p ** · Enlace 3
-acestream://93927c37f60221f66e7421c7ae96aead7b353bab
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 3" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 3 · 1080p ** · Enlace 1
-acestream://f18ad0066d5b194782d383bdd5abd830b2e7c168
-
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 6 🆕 NEW
-acestream://9562bd4ec2b56a496471f82b3cdf12e12d6edce2
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p * · Enlace 7 🆕 NEW
-acestream://143365f98dbe6c62d0be1e48403f2a31a060e725
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 8 🆕 NEW
-acestream://ca3f0edd17216f4c8056d2c07801fec7087ab551
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 9 🆕 NEW
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 1 🆕 NEW
 acestream://59c6bad461b90cbb56591b75857e3a4f79a8a16a
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 2
+acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 3
+acestream://4573b2f3985b08ab29a7a0c4118173abf56b4961
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p * · Enlace 4
+acestream://17a4e20b6c852bac39bb9d6cbffa9177a54717cf
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 5
+acestream://f62faacfd787b5eef5aedcb4964d452c21db0ef9
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · Enlace 6
+acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 7 🆕 NEW
+acestream://9562bd4ec2b56a496471f82b3cdf12e12d6edce2
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p * · Enlace 8 🆕 NEW
+acestream://143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 1080p ** · Enlace 9 🆕 NEW
+acestream://ca3f0edd17216f4c8056d2c07801fec7087ab551
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 2 · 720p * · Enlace 4 🆕 NEW
 acestream://4eebe422997f06d1b4cb4ef61577338a42947d42
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion 2 · 1080p * · Enlace 5 🆕 NEW
