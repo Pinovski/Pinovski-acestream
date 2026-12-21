@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "enabled": {
-    "production": true,
+    "production": false,
     "cardsLab": false,
-    "miTvLab": true
+    "miTvLab": false
   },
   "ratings": {
     "935afe310d3d04e88eafbb279cc6e2739140107c": {
