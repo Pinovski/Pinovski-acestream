@@ -30,7 +30,7 @@ La web tiene **dos indicadores distintos** que no deben confundirse:
 4. No modificar `config/link-ratings.json` por una petición de estrella editorial. Solo tocar ese archivo cuando se solicite expresamente una valoración técnica.
 5. Verificar leyendo de nuevo el archivo que el enlace objetivo tiene la estrella y que el enlace del que se retira ya no la tiene. Comprobar también que las URL y los hashes permanecen idénticos.
 
-**Caso documentado (21-12-2026):** se retiró la estrella editorial de **Sky Sports LaLiga · Enlace 1** (hash `645dc3b0e135e5e0a354d81f7f6faaf32561700b`) y se añadió a **DAZN LaLiga 1 · Enlace 4** (hash `dda5d2cace9bc4cb0918e62bc50d657d4a10496a`). No se modificaron sus hashes ni las valoraciones técnicas.
+**Caso documentado (21-12-2026):** se dejó la estrella editorial únicamente en **DAZN LaLiga 1 · Enlace 4** (hash `dda5d2cace9bc4cb0918e62bc50d657d4a10496a`). Se retiró de **Sky Sports LaLiga · Enlace 1** y de **DAZN LaLiga 1 · Enlace 1**. Estos dos últimos comparten el hash `645dc3b0e135e5e0a354d81f7f6faaf32561700b`, pero la estrella editorial se controla por entrada M3U, no por hash. No se modificaron hashes ni valoraciones técnicas.
 
 - Los distintivos visibles como `NEW` se conservan al renumerar. Solo se añaden o eliminan cuando se solicita expresamente.
 
