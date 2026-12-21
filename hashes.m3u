@@ -9,6 +9,12 @@
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
 
 # ===== FÚTBOL | LALIGA =====
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p
+acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 720p * · Enlace 2 🆕 NEW
+acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p * · Enlace 3 🆕 NEW
+acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 1080p ** · Enlace 1 ⭐ 🆕 NEW
 acestream://3b3634a62aefad855c4ef988797430e11792e551
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 720p ** · Enlace 2 🆕 NEW
@@ -335,12 +341,6 @@ acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
 acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
 
 # ===== FÚTBOL | INTERNACIONAL =====
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p
-acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 720p * · Enlace 2 🆕 NEW
-acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p * · Enlace 3 🆕 NEW
-acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a
 #EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Football [UK] · Enlace adicional
 acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ SkySP PL [UK] · Enlace adicional
