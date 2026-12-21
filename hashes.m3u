@@ -9,13 +9,13 @@
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
 
 # ===== FÚTBOL | LALIGA =====
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p · Enlace 1 ⭐
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p · Enlace 1
 acestream://645dc3b0e135e5e0a354d81f7f6faaf32561700b
 #EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 720p * · Enlace 2 🆕 NEW
 acestream://3f3a445cb430731b4b2ed64f5b8836d9e1efab89
 #EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | LALIGA",⚽ Sky Sports LaLiga · 1080p * · Enlace 3 🆕 NEW
 acestream://1fa594e33630eb69d67c4351704f74f91e4b5c3a
-#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · Enlace 1 ⭐
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · Enlace 1
 acestream://3097d7e7ff0fe414711ee067a841168b6f5671cb
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 1080p ** · Enlace 3 🆕 NEW
 acestream://3b3634a62aefad855c4ef988797430e11792e551
@@ -39,13 +39,13 @@ acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
 acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 720p · Enlace 13
 acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 1 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 1 🆕 NEW
 acestream://bd49245aabf870196425d318f2df3a08ab1fee95
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 2 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 2 🆕 NEW
 acestream://d303159b5547a464ed870d881a37c90fac96d764
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 3 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p ** · Enlace 3 🆕 NEW
 acestream://f660e3a54a5430377416880af26cb820c806a030
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 720p * · Enlace 4 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 720p * · Enlace 4 🆕 NEW
 acestream://ad0e71b61c642f5586edaac5310f73243b28874e
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga · 1080p * · Enlace 5
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
@@ -105,11 +105,11 @@ acestream://10f8b302cc3b2eb96ee53130286988f07845467a
 acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a
 #EXTINF:-1 tvg-id="M+ LaLiga 3" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA",⚽ M+ LaLiga 3 · 1080p ** · Enlace 2
 acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9
-#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 720p * · Enlace 1 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 720p * · Enlace 1 🆕 NEW
 acestream://ed8ddc50935a8455f87feacd05f77aa3ebc47841
 #EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 720p ** · Enlace 2 🆕 NEW
 acestream://b8c98547f69c38b81533fbe495398709500bd958
-#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 1080p * · Enlace 3 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 1080p * · Enlace 3 🆕 NEW
 acestream://3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 #EXTINF:-1 tvg-id="DAZN LaLiga 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 2 · 1080p * · Enlace 4 🆕 NEW
 acestream://10f8af53bf8e80bea85c3da2fcdfc8d67a0fdb85
@@ -163,7 +163,7 @@ acestream://bcb1fd32937fd165753d203c01c36b53915f0a42
 acestream://f5b418381a11f4d960430d7527a43de02cf8db
 
 # ===== FÚTBOL | HYPERMOTION =====
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 1 ⭐ 🆕 NEW
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p ** · Enlace 1 🆕 NEW
 acestream://59c6bad461b90cbb56591b75857e3a4f79a8a16a
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION",⚽ LaLiga TV Hypermotion · 720p * · Enlace 2
 acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
