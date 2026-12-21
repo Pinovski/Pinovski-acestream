@@ -17,9 +17,22 @@ El procedimiento obligatorio es:
 
 ## Estrellas y distintivos
 
-- Las valoraciones de estrellas se asocian al hash del enlace en `config/link-ratings.json`, no a su número de orden. Al mover o renumerar una entrada, no se debe trasladar la valoración a otro hash.
+La web tiene **dos indicadores distintos** que no deben confundirse:
+
+1. **Estrella editorial del enlace (`⭐`):** se escribe directamente en el título de la entrada `#EXTINF` de la M3U. El parser de `index.html` la lee mediante `isStarred` y `newBadgeHTML()`, y la muestra como distintivo del enlace. Esta es la estrella que se debe mover cuando se pide destacar o dejar de destacar un enlace concreto.
+2. **Valoración técnica del enlace:** se almacena en `config/link-ratings.json`, asociada al hash Acestream. La genera el módulo `data/link-ratings.js` como indicador independiente (estable, intermitente, no funciona o pendiente). No representa la selección editorial.
+
+**Procedimiento para cambiar una estrella editorial:**
+
+1. Leer la versión actual de `hashes.m3u` y localizar cada entrada por canal, número de enlace y hash.
+2. Comprobar el par completo `#EXTINF` + URL para no confundir enlaces con el mismo nombre o número en otros canales.
+3. Añadir o quitar únicamente el carácter `⭐` del título `#EXTINF` solicitado. No cambiar el hash, la resolución, el número de enlace, `NEW` ni otros metadatos.
+4. No modificar `config/link-ratings.json` por una petición de estrella editorial. Solo tocar ese archivo cuando se solicite expresamente una valoración técnica.
+5. Verificar leyendo de nuevo el archivo que el enlace objetivo tiene la estrella y que el enlace del que se retira ya no la tiene. Comprobar también que las URL y los hashes permanecen idénticos.
+
+**Caso documentado (21-12-2026):** se retiró la estrella editorial de **Sky Sports LaLiga · Enlace 1** (hash `645dc3b0e135e5e0a354d81f7f6faaf32561700b`) y se añadió a **DAZN LaLiga 1 · Enlace 4** (hash `dda5d2cace9bc4cb0918e62bc50d657d4a10496a`). No se modificaron sus hashes ni las valoraciones técnicas.
+
 - Los distintivos visibles como `NEW` se conservan al renumerar. Solo se añaden o eliminan cuando se solicita expresamente.
-- Si se solicita añadir una estrella, actualizar la valoración del hash correcto en `config/link-ratings.json` y verificar que no se ha alterado ninguna otra valoración.
 
 ## Verificación y publicación
 
