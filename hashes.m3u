@@ -378,7 +378,9 @@ acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
 acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 2
 acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c
-#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto · 1080p * · Enlace 1
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto · 1080p · Enlace 1 ⭐
+acestream://fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto · 1080p * · Enlace 2
 acestream://d9e468180fcd3dcd45141dc09f56ea21eb88912e
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 2 · 1080p * · Enlace 1
 acestream://dce8628942410de57606a6849ab6be46de3f9458
