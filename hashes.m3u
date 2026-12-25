@@ -1,9 +1,9 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-# ACTUALIZADO: 20/12/2026
+# ACTUALIZADO: 25/12/2026
 # CATEGORÍAS: 26
-# TOTAL ENTRADAS: 378 (366 Acestream + 12 HTTP)
+# TOTAL ENTRADAS: 380 (368 Acestream + 12 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
 # ORGANIZACIÓN: bloques contiguos por categoría temática
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
@@ -438,11 +438,15 @@ acestream://21613b7686a0f8db244638039aa019ccac877005
 acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
 
 # ===== DEPORTES | EUROSPORT =====
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 720p ** · Enlace 1
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p * · Enlace 1
+acestream://8d1dc57716dc46438dd8d682238082634278bcbf
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p ** · Enlace 2
+acestream://ec6fde2395a9f3a20fa5a5259da880050a445f2a
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 720p ** · Enlace 3
 acestream://0c875e3b7827dc275a4fe529b5f339677c857d72
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p * · Enlace 2
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p * · Enlace 4
 acestream://38e42762b12e5103896a7bc8d50da6b5fa47184e
-#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p ** · Enlace 3
+#EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p ** · Enlace 5
 acestream://3ff822ee375ac632d7b91fe31b0fe66fed020c2e
 #EXTINF:-1 tvg-id="Eurosport 2" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 2 · 1080p * · Enlace 1
 acestream://196a1dd0363a0883d9d1b1c0f703f2cfe0df99b7
