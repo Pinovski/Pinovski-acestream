@@ -10,6 +10,9 @@ if (!serviceAccountText || !projectId || !messageBody) {
 }
 
 const serviceAccount = JSON.parse(serviceAccountText);
+if (serviceAccount.project_id && serviceAccount.project_id !== projectId) {
+  throw new Error('FIREBASE_PROJECT_ID no coincide con el project_id de FIREBASE_SERVICE_ACCOUNT.');
+}
 const app = initializeApp({
   credential: cert(serviceAccount),
   projectId
