@@ -7,14 +7,14 @@ if (!previousPath || !currentPath) {
 
 function extractChannels(text) {
   const channels = [];
-  for (const line of text.split(/\\r?\\n/)) {
+  for (const line of text.split(/\r?\n/)) {
     if (!line.startsWith('#EXTINF')) continue;
 
-    // Encuentra la coma separadora ignorando las que puedan existir dentro de atributos entre comillas.
+    // Encuentra la primera coma separadora ignorando las que estén dentro de atributos entre comillas.
     let quoted = false;
     let comma = -1;
     for (let index = 0; index < line.length; index += 1) {
-      if (line[index] === '"' && line[index - 1] !== '\\\\') quoted = !quoted;
+      if (line[index] === '"' && line[index - 1] !== '\\') quoted = !quoted;
       else if (line[index] === ',' && !quoted) {
         comma = index;
         break;
@@ -23,24 +23,24 @@ function extractChannels(text) {
     if (comma < 0) continue;
 
     const rawTitle = line.slice(comma + 1).trim();
-    const groupMatch = line.match(/\\bgroup-title="([^"]*)"/i);
+    const groupMatch = line.match(/\bgroup-title="([^"]*)"/i);
     const group = (groupMatch?.[1] || '').trim();
 
     // Quita sólo etiquetas técnicas conocidas. Un punto medio que forme parte del nombre
     // del canal se conserva, y la categoría no participa en la identidad.
-    const suffixMatch = rawTitle.match(/\\s+[·•]\\s+(?:\\d{3,4}\\s?p|\\d+k|uhd|fhd|hd|sd|enlace(?:\\s+(?:\\d+|adicional))?|fuente\\s*:|source\\s*:).*$/iu);
+    const suffixMatch = rawTitle.match(/\s+[·•]\s+(?:\d{3,4}\s?p|\d+k|uhd|fhd|hd|sd|enlace(?:\s+(?:\d+|adicional))?|fuente\s*:|source\s*:).*$/iu);
     const baseTitle = suffixMatch ? rawTitle.slice(0, suffixMatch.index) : rawTitle;
     const name = baseTitle
-      .replace(/^[\\p{Extended_Pictographic}\\p{Emoji_Presentation}\\uFE0F\\u200D\\s]+/u, '')
-      .replace(/[\\s⭐🆕]+$/u, '')
-      .replace(/\\s+/gu, ' ')
+      .replace(/^[\p{Extended_Pictographic}\p{Emoji_Presentation}\uFE0F\u200D\s]+/u, '')
+      .replace(/[\s⭐🆕]+$/u, '')
+      .replace(/\s+/gu, ' ')
       .trim();
 
     const key = name
       .normalize('NFKD')
-      .replace(/\\p{Diacritic}/gu, '')
+      .replace(/\p{Diacritic}/gu, '')
       .toLocaleLowerCase('es')
-      .replace(/[^\\p{Letter}\\p{Number}]+/gu, ' ')
+      .replace(/[^\p{Letter}\p{Number}]+/gu, ' ')
       .trim();
 
     if (!key || key.length < 2) continue;
@@ -49,6 +49,7 @@ function extractChannels(text) {
 
   return channels;
 }
+
 const previous = extractChannels(readFileSync(previousPath, 'utf8'));
 const current = extractChannels(readFileSync(currentPath, 'utf8'));
 const known = new Set(previous.map(channel => channel.key));
@@ -64,7 +65,7 @@ for (const channel of current) {
 function writeOutput(name, value) {
   if (!process.env.GITHUB_OUTPUT) return;
   const safe = String(value).replace(/[\r\n]/g, ' ').trim();
-  appendFileSync(process.env.GITHUB_OUTPUT, `${name}=${safe}\n`);
+  appendFileSync(process.env.GITHUB_OUTPUT, name + '=' + safe + '\n');
 }
 
 if (!additions.length) {
@@ -76,12 +77,13 @@ if (!additions.length) {
 
 const names = additions.slice(0, 3).map(channel => channel.name);
 const remaining = additions.length - names.length;
-let body = `${additions.length} canal${additions.length === 1 ? '' : 'es'} nuevo${additions.length === 1 ? '' : 's'}: ${names.join(', ')}`;
-if (remaining > 0) body += ` y ${remaining} más`;
+let body = additions.length + ' canal' + (additions.length === 1 ? '' : 'es')
+  + ' nuevo' + (additions.length === 1 ? '' : 's') + ': ' + names.join(', ');
+if (remaining > 0) body += ' y ' + remaining + ' más';
 body += '. Abre Gabriel AceStream para verlos.';
 if (body.length > 180) body = body.slice(0, 177).trimEnd() + '…';
 
 writeOutput('has_new_channels', 'true');
 writeOutput('new_channel_count', additions.length);
 writeOutput('message_body', body);
-console.log(`Detectados ${additions.length} canales nuevos: ${additions.map(channel => channel.name).join(', ')}`);
+console.log('Detectados ' + additions.length + ' canales nuevos: ' + additions.map(channel => channel.name).join(', '));
