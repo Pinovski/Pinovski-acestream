@@ -424,6 +424,8 @@ acestream://c4acde347445b0a07a9e8695b4254bee2b2df570
 # ===== DEPORTES | DAZN =====
 #EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 720p · Enlace 1 ⭐
 acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · Enlace 2 ⭐
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p * · Enlace 3
 acestream://626f30abf7243049bbb9035218784265976d3108
 #EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p ** · Enlace 4
@@ -522,8 +524,6 @@ acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
 acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 BT Sport 3 [UK] · Enlace adicional
 acestream://5f966c123759de46dff29c379266b7a403452033
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 DAZN1 · Enlace adicional
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 DAZN2 · Enlace adicional
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 DAZN3 · Enlace adicional
