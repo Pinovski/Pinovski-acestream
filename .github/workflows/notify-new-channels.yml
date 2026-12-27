@@ -6,6 +6,8 @@ on:
       - main
     paths:
       - hashes.m3u
+      - scripts/**
+      - .github/workflows/notify-new-channels.yml
 
 permissions:
   contents: read
