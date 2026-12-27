@@ -588,6 +588,10 @@ acestream://ee5cd7316e917f156bf8d176a11da98fe403b0b2
 acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL",🏆 Футбольный HD [RU] · Enlace adicional
 acestream://92f8939c7bff6bcb7e6da39379bb3d7a6a76693f
+#EXTINF:-1 tvg-id="Sky Sport 2 HD [DE]" group-title="DEPORTES | INTERNACIONAL",Sky Sport 2 HD [DE] · Enlace adicional
+acestream://fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 tvg-id="Sky Sport 1 HD [DE]" group-title="DEPORTES | INTERNACIONAL",Sky Sport 1 HD [DE] · Enlace adicional
+acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d
 
 # ===== DEPORTES | MOVISTAR =====
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR",🏆 M+ Deportes · 720p * · Enlace 1
