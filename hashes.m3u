@@ -355,10 +355,10 @@ acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
 acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Main Event [UK] · Enlace adicional
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN Sports 3 TR · 720p * · Enlace 1
-acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL",⚽ DAZN 1 España ⭐
 acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN Sports 3 TR · 720p * · Enlace 1
+acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ Polsat Sport Premium 2 PL
 acestream://3147c586346aee00c005d1caa55204d38678c95f
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ MATCH! Football 2 (HD)
