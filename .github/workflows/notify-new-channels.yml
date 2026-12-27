@@ -24,6 +24,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Probar identidad de canales y detección de altas
+        run: node --test scripts/tests/*.test.mjs
+
       - name: Detectar canales realmente nuevos
         id: detect
         shell: bash
