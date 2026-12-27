@@ -3,7 +3,7 @@
 
 # ACTUALIZADO: 27/12/2026
 # CATEGORÍAS: 26
-# TOTAL ENTRADAS: 381 (369 Acestream + 12 HTTP)
+# TOTAL ENTRADAS: 382 (370 Acestream + 12 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
 # ORGANIZACIÓN: bloques contiguos por categoría temática
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
@@ -422,9 +422,11 @@ acestream://e72d03fb9694164317260f684470be9ab781ed95
 acestream://c4acde347445b0a07a9e8695b4254bee2b2df570
 
 # ===== DEPORTES | DAZN =====
-#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p * · Enlace 1
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 720p · Enlace 1 ⭐
+acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p * · Enlace 2
 acestream://626f30abf7243049bbb9035218784265976d3108
-#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p ** · Enlace 2
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 1 · 1080p ** · Enlace 3
 acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633
 #EXTINF:-1 tvg-id="DAZN 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN",🏆 DAZN 2 · 720p ** · Enlace 1
 acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e
