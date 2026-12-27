@@ -353,6 +353,8 @@ acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
 acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL",⚽ SkySP PL [UK] · Enlace adicional
 acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Main Event [UK] · Enlace adicional
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN Sports 3 TR · 720p * · Enlace 1
 acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL",⚽ DAZN 1 España ⭐
@@ -376,8 +378,6 @@ acestream://b6baa046075d82da300fc1b16de96067a8b9540e
 acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9
 #EXTINF:-1 tvg-id="DAZN 1 Alemania" group-title="FÚTBOL | INTERNACIONAL",⚽ DAZN 1 Alemania · ? · Enlace 1 ⭐
 acestream://897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Main Event [UK] · Enlace adicional
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-id="DAZN 2 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL",⚽ DAZN 2 Portugal · Enlace adicional ⭐
 acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1 tvg-id="Polsat Sport" group-title="FÚTBOL | INTERNACIONAL",⚽ Polsat Sport · Enlace adicional
