@@ -448,6 +448,8 @@ acestream://21613b7686a0f8db244638039aa019ccac877005
 acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
 #EXTINF:-1 tvg-id="DAZN 2 Bar HD [DE]" group-title="DEPORTES | DAZN",DAZN 2 Bar HD [DE] · Enlace adicional ⭐
 acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 tvg-id="DAZN2" group-title="DEPORTES | DAZN",DAZN2 · Enlace adicional ⭐
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
 
 # ===== DEPORTES | EUROSPORT =====
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT",🏆 Eurosport 1 · 1080p * · Enlace 1 ⭐
