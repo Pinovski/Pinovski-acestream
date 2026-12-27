@@ -376,6 +376,8 @@ acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9
 acestream://897e73c9d578848f596585314ecb9ae067c0e229
 #EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL",⚽ Sky Sports Main Event [UK] · Enlace adicional
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-id="Polsat Sport" group-title="FÚTBOL | INTERNACIONAL",⚽ Polsat Sport · Enlace adicional
+acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f
 
 # ===== DEPORTES | BALONCESTO =====
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 720p ** · Enlace 1
