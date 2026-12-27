@@ -378,6 +378,8 @@ acestream://897e73c9d578848f596585314ecb9ae067c0e229
 acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-id="Polsat Sport" group-title="FÚTBOL | INTERNACIONAL",⚽ Polsat Sport · Enlace adicional
 acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f
+#EXTINF:-1 tvg-id="beIN SPORTS HD 1 [TR]" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN SPORTS HD 1 [TR] · Enlace adicional
+acestream://118416583faa3fb4f03800173429b6b844b43a52
 
 # ===== DEPORTES | BALONCESTO =====
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 720p ** · Enlace 1
