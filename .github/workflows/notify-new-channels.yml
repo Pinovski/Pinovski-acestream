@@ -1,0 +1,74 @@
+name: Notify new AceStream channels
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - hashes.m3u
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar la lista con historial
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Detectar canales realmente nuevos
+        id: detect
+        shell: bash
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+        run: |
+          if [ -z "$BEFORE_SHA" ] || [[ "$BEFORE_SHA" =~ ^0+$ ]]; then
+            echo "Sin versión anterior; se establece la línea base sin notificar."
+            echo "has_new_channels=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git show "$BEFORE_SHA:hashes.m3u" > "$RUNNER_TEMP/previous-hashes.m3u"
+          node scripts/detect-new-channels.mjs "$RUNNER_TEMP/previous-hashes.m3u" hashes.m3u
+
+      - name: Explicar por qué no se envía
+        if: steps.detect.outputs.has_new_channels != 'true'
+        run: echo "No se han añadido canales nuevos. No se envía ninguna notificación."
+
+      - name: Comprobar configuración Firebase
+        id: firebase
+        if: steps.detect.outputs.has_new_channels == 'true'
+        shell: bash
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+        run: |
+          if [ -z "$FIREBASE_SERVICE_ACCOUNT" ] || [ -z "$FIREBASE_PROJECT_ID" ]; then
+            echo "::warning::Faltan FIREBASE_SERVICE_ACCOUNT y/o FIREBASE_PROJECT_ID. La detección ha funcionado, pero el envío FCM queda pendiente de configurar los secretos."
+            echo "configured=false" >> "$GITHUB_OUTPUT"
+            echo "### Aviso FCM no enviado" >> "$GITHUB_STEP_SUMMARY"
+            echo "Se detectaron canales nuevos, pero faltan los secretos Firebase del repositorio." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "configured=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Instalar Firebase Admin SDK
+        if: steps.detect.outputs.has_new_channels == 'true' && steps.firebase.outputs.configured == 'true'
+        run: |
+          npm init -y
+          npm install --no-save firebase-admin@^13
+
+      - name: Enviar un único resumen a los dispositivos suscritos
+        if: steps.detect.outputs.has_new_channels == 'true' && steps.firebase.outputs.configured == 'true'
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+          MESSAGE_BODY: ${{ steps.detect.outputs.message_body }}
+        run: node scripts/send-fcm-notification.mjs
